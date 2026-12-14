@@ -1,0 +1,13 @@
+{% extends 'base.html' %}{% from 'macros.html' import post_button %}
+{% block title %}{{ _('المستخدمون') }}{% endblock %}
+{% block content %}
+<h1>{{ _('المستخدمون') }}</h1>{% include 'admin/_nav.html' %}
+<div class="table-wrap"><table>
+  <thead><tr><th>{{ _('المستخدم') }}</th><th>{{ _('البريد') }}</th><th>{{ _('انضم') }}</th><th>{{ _('آخر دخول') }}</th><th>{{ _('تقييمات') }}</th><th>{{ _('مفضلة') }}</th><th>{{ _('قرأها') }}</th><th>{{ _('الصلاحية') }}</th></tr></thead>
+  <tbody>{% for u in users %}<tr>
+    <td>{{ u.display_name }} <small class="muted" dir="ltr">@{{ u.username }}</small></td><td dir="ltr">{{ u.email }}</td>
+    <td>{{ u.created_at|dtfmt }}</td><td>{{ u.last_login_at|dtfmt or '—' }}</td>
+    <td>{{ u.ratings|string|ar }}</td><td>{{ u.favorites|string|ar }}</td><td>{{ u.reads|string|ar }}</td>
+    <td>{% if u.is_admin %}<span class="chip gold small">{{ _('مشرف') }}</span>{% endif %}
+      {% if u.id != current_user['id'] %}{{ post_button(url_for('admin.toggle_admin', user_id=u.id), _('سحب') if u.is_admin else _('ترقية'), 'btn ghost small', confirm=_('تغيير صلاحية هذا المستخدم؟')) }}{% endif %}</td></tr>{% endfor %}</tbody></table></div>
+{% endblock %}

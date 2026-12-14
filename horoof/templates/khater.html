@@ -1,0 +1,52 @@
+﻿{% extends 'base.html' %}{% from 'macros.html' import icon, cover %}
+{% block title %}{{ _('ابحث بما يجول بخاطرك') }}{% endblock %}
+{% block content %}
+<section>
+  <h1>{{ _('ابحث بما يجول بخاطرك') }}</h1>
+  <p class="muted">{{ _('اكتب ما تشعر به أو ما تريد قراءته بكلماتك، مثل «رواية حب حزينة عن الغربة»، وسنقترح كتبًا مناسبة.') }}</p>
+  {% if unavailable %}
+  <div class="flash info" role="status">{{ icon('info', 16) }} {{ _('بيانات هذه الصفحة غير متوفرة على الخادم حاليًا.') }}</div>
+  {% else %}
+  <form method="get" action="{{ url_for('khater.index') }}" role="search">
+    <div class="search">
+      <input type="search" name="q" value="{{ q }}" placeholder="{{ _('مثال: كتاب يعلّمني تنظيم وقتي…') }}" maxlength="200" dir="auto" aria-label="{{ _('جملة البحث') }}" autocomplete="off" required>
+      <button class="btn" type="submit">{{ icon('search', 18) }} {{ _('بحث') }}</button>
+    </div>
+    <div class="filters">
+      <label>{{ _('الصيغة') }} <select name="fmt"><option value="">{{ _('كل الصيغ') }}</option>{% for v, label in formats %}<option value="{{ v }}" {% if fmt == v %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+      <label>{{ _('اللغة') }} <select name="lang"><option value="">{{ _('كل اللغات') }}</option>{% for v, label in languages %}<option value="{{ v }}" {% if lang == v %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+      <label>{{ _('الصنف') }} <select name="category"><option value="">{{ _('كل الأصناف') }}</option>{% for v, label in categories %}<option value="{{ v }}" {% if category == v %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+      {% if fmt or lang or category %}<a class="btn ghost small" href="{{ url_for('khater.index', q=q or None) }}">{{ _('إعادة ضبط الفلاتر') }}</a>{% endif %}
+    </div>
+  </form>
+  {% if mode == 'keyword' %}
+  <div class="flash info" role="status">{{ icon('info', 16) }} {{ _('البحث بالمعنى غير مفعّل على هذا الخادم، فالنتائج تعتمد على تطابق الكلمات وقد تكون أقل دقة.') }}</div>
+  {% endif %}
+  {% if results is none %}
+    <p class="muted">{{ _('جرّب مثلًا:') }}</p>
+    <ul class="reasons">{% for e in examples %}<li><a href="{{ url_for('khater.index', q=e) }}">{{ e }}</a></li>{% endfor %}</ul>
+  {% elif not results %}
+    <section class="empty"><h2>{{ _('لا توجد نتائج') }}</h2><p class="muted">{{ _('لم نجد كتبًا مناسبة. جرّب وصفًا آخر أو أزل الفلاتر.') }}</p></section>
+  {% else %}
+    <p class="muted">{{ _('{n} كتابًا مقترحًا', n=results|length|string|ar) }}</p>
+    <div class="grid">{% for b in results %}
+      <article class="card book">
+        {% if b.id %}<a class="cover-link" href="{{ url_for('pages.book', book_id=b.id) }}" aria-label="{{ _('عرض تفاصيل الكتاب') }}: {{ b.title }}">{{ cover(b) }}</a>{% elif b.link %}<a class="cover-link" href="{{ b.link }}" target="_blank" rel="noopener noreferrer" aria-label="{{ _('فتح صفحة الكتاب عند المتجر') }}: {{ b.title }}">{{ cover(b) }}</a>{% else %}<span class="cover-link">{{ cover(b) }}</span>{% endif %}
+        <div class="book-body">
+          <h3>{% if b.id %}<a href="{{ url_for('pages.book', book_id=b.id) }}">{{ b.title }}</a>{% elif b.link %}<a href="{{ b.link }}" target="_blank" rel="noopener noreferrer">{{ b.title }}</a>{% else %}{{ b.title }}{% endif %}</h3>
+          <p class="muted authors">{{ b.authors or _('مؤلف غير معروف') }}</p>
+          <p class="meta">
+            {% if b.format_label %}<span class="chip small">{{ b.format_label }}</span>{% endif %}
+            {% if b.language_label %}<span class="chip small">{{ b.language_label }}</span>{% endif %}
+            {% for c in b.category_labels %}<span class="chip small">{{ c }}</span>{% endfor %}
+          </p>
+          {% if b.description %}<p class="muted">{{ b.description|truncate(170, True, '…') }}</p>{% endif %}
+          {% if b.price %}<p class="meta"><span class="chip gold small">{{ b.price }} {{ b.currency }}</span></p>{% endif %}
+        </div>
+      </article>{% endfor %}
+    </div>
+    <p class="muted"><small>{{ _('تُحمَّل أغلفة هذه الصفحة من متاجر خارجية (Apple Books وGoogle Books) مباشرةً إلى متصفحك، ولا نخزّنها عندنا.') }}</small></p>
+  {% endif %}
+  {% endif %}
+</section>
+{% endblock %}

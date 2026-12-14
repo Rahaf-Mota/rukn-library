@@ -1,0 +1,79 @@
+/* حروف — ثيم الباليت البني (يُحمَّل بعد app.css مباشرة)
+   يغيّر الألوان والخطوط فقط: لا تخطيط، لا أحجام، لا مكونات جديدة.
+   الباليت:
+     Chocolate Brown #98582A   Camel #BC9457   Dark Wine #6F1E1B
+     Light Apricot   #FFE6A9   Dark Coffee #43271B                     */
+
+:root{
+  /* ---- اللون الأساسي (الهيدر، الأزرار، العناوين، الفوتر) ---- */
+  --navy:#6F1E1B;        /* Dark Wine: الهيدر + الأزرار الأساسية + لون العناوين */
+  --navy-2:#43271B;      /* Dark Coffee: الفوتر + بداية تدرّج الواجهة الرئيسية */
+  --navy-3:#98582A;      /* Chocolate Brown: التمرير (hover) + نهاية التدرّج */
+
+  /* ---- لون التمييز (أزرار ذهبية، أرقام، أيقونات على الخلفيات الداكنة) ---- */
+  --gold:#BC9457;        /* Camel */
+  --gold-d:#7A4521;      /* بني أغمق من Chocolate: نصوص التمييز على الخلفية الفاتحة (التقييم، التلميحات) */
+  --gold-soft:#FFE6A9;   /* Light Apricot: الشريط التنبيهي والشارات الذهبية */
+
+  /* ---- اللون الثانوي (الشارات، حالة "تم/مفعّل") ---- */
+  --teal:#98582A;        /* Chocolate Brown */
+  --teal-d:#7A4521;
+  --teal-soft:#F6E3B8;   /* درجة أفتح من Apricot */
+  --ok:#98582A;
+
+  /* ---- الخلفيات والنصوص ---- */
+  --paper:#FFF3D6;       /* خلفية الصفحة: Apricot مخفّف حتى لا يتعب العين */
+  --card:#FFFCF4;        /* البطاقات */
+  --ink:#43271B;         /* Dark Coffee: النص العادي */
+  --muted:#6B4A38;       /* النص الثانوي (تباين 7:1 على الخلفية) */
+  --line:#E6CF9B;        /* الحدود والفواصل */
+  --shadow:0 1px 2px rgba(67,39,27,.08),0 8px 24px rgba(67,39,27,.12);
+
+  /* ---- الخطوط ---- */
+  --font:"IBM Plex Sans Arabic","Noto Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif;
+  --display:"Cairo","IBM Plex Sans Arabic","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif;
+}
+
+/* ---- ألوان كانت مكتوبة مباشرة في app.css (كلها ألوان فقط) ---- */
+.banner{color:#43271B;border-bottom-color:#E2C98E}
+.nav a,.site-header .btn-icon{color:#F3DDB0}
+.btn:hover{box-shadow:0 4px 14px rgba(67,39,27,.28)}
+.btn.gold:hover{background:#CDA970}
+.reasons{color:#43271B}
+.star{color:#D9C393}
+.chip.gold{color:#6B3F1D}
+.flash.success{border-color:#DDBF86;color:#5A3319}
+.flash.info{border-color:#E2C98E;color:#43271B}
+.dlg-status{color:#43271B}
+th{background:#FBEBC4}
+.site-footer{color:#E3CFA3}
+.eyebrow,.site-footer b,.linkbtn,.cover-author{color:#E6C98F}   /* Camel أفتح لوضوح أعلى على الخلفية الداكنة */
+.linkbtn:hover{color:#fff}
+
+/* ---- الصور الرمزية (avatar) ---- */
+.av0{background:#43271B}.av1{background:#98582A}.av2{background:#6F1E1B}.av3{background:#8F6D35}
+.av4{background:#5A3426}.av5{background:#B0713B}.av6{background:#7A4521}.av7{background:#4E3A2E}
+
+/* ---- أغلفة الكتب المولّدة (cv0..cv11) بنفس العائلة اللونية ---- */
+.cover{box-shadow:0 6px 16px rgba(67,39,27,.35)}
+.cover-img{background:#2A1710}
+.cover.has-photo{background:#2A1710!important}
+.cv0{background:linear-gradient(160deg,#6F1E1B,#43271B)}
+.cv1{background:linear-gradient(160deg,#98582A,#5A3319)}
+.cv2{background:linear-gradient(160deg,#8F6D35,#4E3A1A)}
+.cv3{background:linear-gradient(160deg,#A12E2A,#4E1210)}
+.cv4{background:radial-gradient(circle at 70% 25%,#BC9457,#5A3319 70%)}
+.cv5{background:repeating-linear-gradient(135deg,#7A4521 0 14px,#68391B 14px 28px)}
+.cv6{background:linear-gradient(160deg,#B0713B,#6B3F1D)}
+.cv7{background:radial-gradient(circle at 30% 80%,#98582A,#43271B 72%)}
+.cv8{background:repeating-linear-gradient(0deg,#43271B 0 10px,#573423 10px 20px)}
+.cv9{background:linear-gradient(200deg,#6B4A38,#2B1A12)}
+.cv10{background:radial-gradient(circle at 20% 20%,#6F1E1B,#2E1410 75%)}
+.cv11{background:linear-gradient(160deg,#8F6D35,#43271B)}
+
+/* ---- الشعار: «رُكن» بخط Mirza (يتطلب إضافة الخط في سطر Google Fonts داخل base.html) ---- */
+.brand{color:#FFE6A9}
+.brand-name{font-family:"Mirza","Noto Naskh Arabic",serif;font-weight:700;font-size:2rem;letter-spacing:0;color:#FFE6A9}
+
+/* ---- اسم الموقع «رُكن» حيثما ورد في النصوص: نفس خط الشعار (Mirza) ---- */
+.rokn{font-family:"Mirza","Noto Naskh Arabic",serif;font-weight:700;font-size:1.08em;letter-spacing:0;font-style:normal}

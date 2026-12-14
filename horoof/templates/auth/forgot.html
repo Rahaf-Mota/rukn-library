@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block title %}{{ _('استعادة كلمة المرور') }}{% endblock %}
+{% block content %}
+<section class="auth card">
+  <h1>{{ _('استعادة كلمة المرور') }}</h1>
+  {% if unavailable %}
+  <div class="flash info" role="status">{{ _('استعادة كلمة المرور عبر البريد غير مفعّلة على هذا الخادم حاليًا. تواصل مع مشرف الموقع.') }}</div>
+  {% else %}
+  {% if error %}<div class="flash error" role="alert">{{ error }}</div>{% endif %}
+  {% if message %}<div class="flash success" role="status">{{ message }}</div>{% endif %}
+  <form method="post" novalidate>
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <div class="field"><label for="f-email">{{ _('البريد الإلكتروني المسجّل') }}</label>
+      <input id="f-email" name="email" type="email" required autocomplete="email" dir="ltr" autofocus></div>
+    <button class="btn gold big block" type="submit">{{ _('أرسل رابط الاستعادة') }}</button>
+  </form>
+  {% endif %}
+  <p class="muted center"><a href="{{ url_for('auth.login') }}">{{ _('العودة إلى تسجيل الدخول') }}</a></p>
+</section>
+{% endblock %}

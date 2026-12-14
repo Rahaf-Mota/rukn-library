@@ -1,0 +1,49 @@
+{% extends 'base.html' %}{% from 'macros.html' import pager %}
+{% block title %}{{ _('رضا الموقع') }}{% endblock %}
+{% block content %}
+<h1>{{ _('رضا المستخدمين عن الموقع') }}</h1>{% include 'admin/_nav.html' %}
+<p class="muted">{{ _('تقييمات تجربة الموقع فقط (منفصلة عن تقييمات الكتب). التواريخ بالتوقيت العالمي (UTC)، وكل مستخدم أو زائر له تقييم حالي واحد؛ تاريخ التقييم هو آخر مرة أرسله أو عدّله.') }}</p>
+
+<form method="get" action="{{ url_for('admin.feedback') }}" class="card filter-form" aria-label="{{ _('تصفية حسب التاريخ') }}">
+  <div class="chips" role="group" aria-label="{{ _('نطاقات جاهزة') }}">
+    {% for key, label in ranges.items() if key != 'custom' %}
+    <a class="chip{% if range_key == key %} gold{% endif %}" href="{{ url_for('admin.feedback', range=key) }}" {% if range_key == key %}aria-current="true"{% endif %}>{{ label }}</a>{% endfor %}
+  </div>
+  <div class="filter-custom">
+    <input type="hidden" name="range" value="custom">
+    <div class="field"><label for="f-from">{{ _('من تاريخ') }}</label><input id="f-from" name="from" type="date" value="{{ date_from }}" dir="ltr"></div>
+    <div class="field"><label for="f-to">{{ _('إلى تاريخ') }}</label><input id="f-to" name="to" type="date" value="{{ date_to }}" dir="ltr"></div>
+    <button class="btn small" type="submit">{{ _('طبّق النطاق') }}</button>
+  </div>
+  {% if range_error %}<p class="flash error" role="alert">{{ range_error }}</p>{% endif %}
+  <p class="muted">{{ _('النطاق المعروض:') }} <b>{{ ranges[range_key] }}</b>{% if range_key == 'custom' %} ({{ date_from or '…' }} → {{ date_to or '…' }}){% endif %}
+    {% if stats.first %}  · {{ _('أقدم تقييم:') }} <bdi dir="ltr">{{ stats.first[:10] }}</bdi> {{ _('· أحدث تقييم:') }} <bdi dir="ltr">{{ stats.last[:10] }}</bdi>{% endif %}</p>
+</form>
+
+<section class="stat-row">
+  <div class="stat"><b>{{ stats.average|num(2) if stats.average is not none else '—' }}</b><span>{{ _('متوسط الرضا (من ٥)') }}</span></div>
+  <div class="stat"><b>{{ stats.total|string|ar }}</b><span>{{ _('عدد التقييمات الصالحة') }}</span></div>
+</section>
+
+<section class="card"><h2>{{ _('توزيع التقييمات') }}</h2>
+  {% if stats.total %}
+  <ul class="dist">{% for d in stats.distribution %}
+    <li><span class="dist-label">{{ d.score|string|ar }} ★ <small class="muted">{{ d.label }}</small></span>
+      <progress max="100" value="{{ (d.share * 100)|round|int }}" aria-label="{{ _('{n} نجوم', n=d.score|string|ar) }}"></progress>
+      <span class="dist-n"><b>{{ d.count|string|ar }}</b> <small class="muted">({{ d.share|pct }})</small></span></li>{% endfor %}</ul>
+  {% else %}<p class="muted">{{ _('لا توجد تقييمات في هذا النطاق.') }}</p>{% endif %}
+</section>
+
+<section><h2>{{ _('أحدث التقييمات') }}</h2>
+  {% if recent.rows %}
+  <div class="table-wrap"><table>
+    <thead><tr><th>{{ _('التاريخ (UTC)') }}</th><th>{{ _('التقييم') }}</th><th>{{ _('الملاحظة') }}</th><th>{{ _('الحساب') }}</th></tr></thead>
+    <tbody>{% for r in recent.rows %}<tr>
+      <td><bdi dir="ltr">{{ r.updated_at }}</bdi>{% if r.created_at != r.updated_at %}<br><small class="muted">{{ _('عُدّل (الأصل:') }} <bdi dir="ltr">{{ r.created_at[:10] }}</bdi>)</small>{% endif %}</td>
+      <td><span class="rating-avg" aria-label="{{ _('{n} من ٥', n=r.rating|string|ar) }}">{{ r.rating|stars }}</span></td>
+      <td dir="auto">{{ r.comment or '—' }}</td>
+      <td>{{ _('مستخدم مسجّل') if r.signed_in else _('زائر') }}</td></tr>{% endfor %}</tbody></table></div>
+  {{ pager(recent.page, recent.pages, 'admin.feedback') }}
+  {% else %}<section class="empty"><h2>{{ _('لا توجد تقييمات') }}</h2><p class="muted">{{ _('لم يُرسَل أي تقييم في هذا النطاق بعد.') }}</p></section>{% endif %}
+</section>
+{% endblock %}

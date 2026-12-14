@@ -1,0 +1,51 @@
+{% extends 'base.html' %}{% from 'macros.html' import icon, book_card %}
+{% block title %}{{ _('توصياتك') }}{% endblock %}
+{% set note_text = {
+ 'no_history': _('لم نجد لديك تقييمات أو مفضّلة بعد، لذلك اعتمدنا على الهدف والشعبية. قيّم بعض الكتب لتتحسن الاقتراحات.'),
+ 'collab_unavailable_cold_user': _('قيّم ٣ كتب على الأقل لتفعيل «قرّاء بذوق قريب من ذوقك».'),
+ 'collab_unavailable_no_model': _('نموذج القرّاء المتشابهين غير مفعّل (التقييمات المتاحة قليلة).'),
+ 'collab_skipped_for_cold_books': _('تجاهلنا إشارة القرّاء المتشابهين للكتب القليلة التقييمات.'),
+ 'goal_relaxed': _('عدد الكتب المرتبطة بهدفك قليل، فوسّعنا البحث قليلًا لنعرض لك عددًا كافيًا.'),
+ 'unknown_goal_ignored': _('تجاهلنا هدفًا غير معروف.'),
+ 'no_candidates': _('لا توجد كتب تطابق الفلاتر الحالية.')} %}
+{% block content %}
+<section>
+  <h1>{{ _('توصياتك') }}</h1>
+  <p class="muted">
+    {% if params.goals %}{{ _('الأهداف:') }} {% for s in params.goals %}<span class="chip small gold">{{ goal_names.get(s, s) }}</span> {% endfor %}
+    {% else %}{{ _('لم تحدّد هدفًا — الترتيب يعتمد على ذوقك وشعبية الكتب.') }}{% endif %}
+    <a href="{{ url_for('pages.goals') }}">{{ _('غيّر اختيارك') }}</a></p>
+
+  <form class="filters" method="get" action="{{ url_for('pages.recommendations') }}">
+    {% if query.get('mine') == '0' or query.getlist('goals') or query.getlist('genres') %}
+      <input type="hidden" name="mine" value="0">
+      {% for s in params.goals %}<input type="hidden" name="goals" value="{{ s }}">{% endfor %}
+      {% for s in params.genres %}<input type="hidden" name="genres" value="{{ s }}">{% endfor %}
+    {% endif %}
+    <label>{{ _('الترتيب') }} <select name="sort">{% for k, v in sorts.items() %}<option value="{{ k }}" {% if params.sort == k %}selected{% endif %}>{{ v }}</option>{% endfor %}</select></label>
+    <label>{{ _('النوع') }} <select name="fgenre"><option value="">{{ _('الكل') }}</option>{% for gn in genres %}<option value="{{ gn.slug }}" {% if params.fgenre == gn.slug %}selected{% endif %}>{{ gn.name }}</option>{% endfor %}</select></label>
+    <label>{{ _('أقل تقييم') }} <select name="min_rating"><option value="">{{ _('أي') }}</option>{% for v in (3, 3.5, 4) %}<option value="{{ v }}" {% if params.min_rating == v %}selected{% endif %}>{{ v|num(1) }}+</option>{% endfor %}</select></label>
+    <button class="btn small" type="submit">{{ _('تطبيق') }}</button>
+  </form>
+
+  {% for n in notes if n in note_text %}<div class="flash info">{{ icon('info', 16) }} {{ note_text[n] }}</div>{% endfor %}
+
+  {% if cards %}
+    <div class="grid">{% for b in cards %}{{ book_card(b, score=True, hide='remove') }}{% endfor %}</div>
+    <details class="how"><summary>{{ _('كيف حُسبت هذه التوصيات؟') }}</summary>
+      <p>{{ _('نجمع إشارات متاحة فقط ونعطي كل واحدة وزنها:') }}</p>
+      <ul>
+        <li>{{ _('الهدف القرائي:') }} {{ _('مُستخدم') if result.used.goal else _('غير مُستخدم') }}</li>
+        <li>{{ _('التشابه مع كتب أعجبتك (TF-IDF):') }} {{ _('مُستخدم') if result.used.content else _('غير مُستخدم') }}</li>
+        <li>{{ _('قرّاء بذوق قريب (SVD):') }} {{ _('مُستخدم') if result.used.collab else _('غير مُستخدم') }}</li>
+        <li>{{ _('الأنواع المفضّلة:') }} {{ _('مُستخدم') if result.used.preference else _('غير مُستخدم') }}</li>
+        <li>{{ _('التقييم العام المعدَّل (الشعبية): مُستخدم دائمًا') }}</li>
+      </ul>
+      <p class="muted">{{ _('الإشارة غير المتاحة لا تُحتسب صفرًا بل يُعاد توزيع وزنها على الباقي. الأرقام نسبية بين النتائج وليست احتمالات.') }}</p>
+    </details>
+  {% else %}
+    <section class="empty"><h2>{{ _('لا توجد نتائج') }}</h2><p class="muted">{{ _('جرّب إزالة بعض الفلاتر أو اختيار هدف آخر.') }}</p>
+      <a class="btn" href="{{ url_for('pages.recommendations') }}">{{ _('إزالة الفلاتر') }}</a></section>
+  {% endif %}
+</section>
+{% endblock %}

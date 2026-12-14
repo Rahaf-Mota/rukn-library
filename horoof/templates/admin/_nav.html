@@ -1,0 +1,8 @@
+<nav class="tabs admin-tabs" aria-label="{{ _('لوحة الإدارة') }}">
+  <a href="{{ url_for('admin.dashboard') }}" {% if request.endpoint == 'admin.dashboard' %}aria-current="page"{% endif %}>{{ _('نظرة عامة') }}</a>
+  <a href="{{ url_for('admin.books') }}" {% if request.endpoint in ('admin.books','admin.book_edit') %}aria-current="page"{% endif %}>{{ _('الكتب') }}</a>
+  <a href="{{ url_for('admin.goals') }}" {% if request.endpoint == 'admin.goals' %}aria-current="page"{% endif %}>{{ _('الأهداف') }}</a>
+  <a href="{{ url_for('admin.users') }}" {% if request.endpoint == 'admin.users' %}aria-current="page"{% endif %}>{{ _('المستخدمون') }}</a>
+  <a href="{{ url_for('admin.feedback') }}" {% if request.endpoint == 'admin.feedback' %}aria-current="page"{% endif %}>{{ _('رضا الموقع') }}</a>
+  <a href="{{ url_for('admin.evaluation') }}" {% if request.endpoint == 'admin.evaluation' %}aria-current="page"{% endif %}>{{ _('التقييم') }}</a>
+</nav>

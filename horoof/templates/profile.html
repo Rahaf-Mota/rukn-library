@@ -1,0 +1,100 @@
+{% extends 'base.html' %}{% from 'macros.html' import icon, book_card, field, post_button %}
+{% block title %}{{ _('ملفي الشخصي') }}{% endblock %}
+{% set u = current_user %}
+{% block content %}
+<section class="profile-head card">
+  <div class="avatar xl {{ u['avatar_color']|avatar_class }}" aria-hidden="true">{{ u['display_name']|initial }}</div>
+  <div class="profile-id">
+    <h1>{{ u['display_name'] }}</h1>
+    <p class="muted" dir="ltr">@{{ u['username'] }}</p>
+    {% if u['bio'] %}<p dir="auto">{{ u['bio'] }}</p>{% endif %}
+    <ul class="facts">
+      <li><span>{{ _('البريد') }}</span><b dir="ltr">{{ u['email'] }}</b></li>
+      <li><span>{{ _('المدينة') }}</span><b>{{ u['city'] or '—' }}</b></li>
+      <li><span>{{ _('عضو منذ') }}</span><b>{{ u['created_at']|dtfmt }}</b></li>
+      <li><span>{{ _('آخر دخول') }}</span><b>{{ u['last_login_at']|dtfmt or '—' }}</b></li>
+    </ul>
+  </div>
+  <div class="year-goal">
+    <h3>{{ _('هدف {year}', year=stats.year|ar) }}</h3>
+    {% if u['yearly_goal'] %}
+      <progress max="{{ u['yearly_goal'] }}" value="{{ [stats.read_this_year, u['yearly_goal']]|min }}"></progress>
+      <p>{{ _('<b>{n}</b> من {total} كتابًا', n=stats.read_this_year|string|ar, total=u['yearly_goal']|string|ar)|safe }}</p>
+    {% else %}<p class="muted">{{ _('لم تحدد هدفًا سنويًا. غيّره من الإعدادات.') }}</p>{% endif %}
+  </div>
+</section>
+
+<section class="stat-row">
+  <div class="stat"><b>{{ stats.ratings|string|ar }}</b><span>{{ _('تقييم') }}</span></div>
+  <div class="stat"><b>{{ stats.avg_given|num(1) if stats.avg_given else '—' }}</b><span>{{ _('متوسط تقييماتك') }}</span></div>
+  <div class="stat"><b>{{ stats.favorites|string|ar }}</b><span>{{ _('في المفضلة') }}</span></div>
+  <div class="stat"><b>{{ stats.read|string|ar }}</b><span>{{ _('قرأتها') }}</span></div>
+  <div class="stat"><b>{{ stats.reading|string|ar }}</b><span>{{ _('أقرؤها الآن') }}</span></div>
+  <div class="stat"><b>{{ stats.want|string|ar }}</b><span>{{ _('أريد قراءتها') }}</span></div>
+</section>
+
+<section class="card prefs">
+  <h2>{{ _('تفضيلاتي') }}</h2>
+  <p>{{ _('الأهداف:') }} {% for s in prefs.goals %}<span class="chip gold small">{{ goal_names.get(s, s) }}</span>{% else %}<span class="muted">{{ _('لم تحدّد بعد') }}</span>{% endfor %}</p>
+  <p>{{ _('الأنواع:') }} {% for s in prefs.genres %}<span class="chip small">{{ genre_names.get(s, s) }}</span>{% else %}<span class="muted">{{ _('لم تحدّد بعد') }}</span>{% endfor %}</p>
+  <p><a class="btn small" href="{{ url_for('pages.goals') }}">{{ _('عدّل تفضيلاتي') }}</a>
+     <a class="btn gold small" href="{{ url_for('pages.recommendations') }}">{{ _('توصيات لي') }}</a></p>
+</section>
+
+<nav class="tabs" aria-label="{{ _('أقسام الملف') }}">
+  {% for key, label in (('favorites',_('المفضلة')),('read',_('قرأتها')),('reading',_('أقرؤها الآن')),('want',_('أريد قراءتها')),('rated',_('تقييماتي')),('hidden',_('أخفيتها')),('history',_('النشاط')),('settings',_('الإعدادات'))) %}
+  <a href="{{ url_for('pages.profile', tab=key) }}" {% if tab == key %}aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}
+</nav>
+
+{% if tab == 'history' %}
+  {% if timeline %}<ol class="timeline">{% for e in timeline %}
+    <li><span class="muted">{{ e.at|dtfmt }}</span>
+      {% if e.kind == 'rating' %}{{ _('قيّمت <a href="{url}">{title}</a> بـ {n} من ٥', url=url_for('pages.book', book_id=e.book_id), title=e.title|e, n=e.detail|string|ar)|safe }}
+      {% elif e.kind == 'favorite' %}{{ _('أضفت <a href="{url}">{title}</a> إلى المفضلة', url=url_for('pages.book', book_id=e.book_id), title=e.title|e)|safe }}
+      {% else %}{{ e.detail|status_ar }}: <a href="{{ url_for('pages.book', book_id=e.book_id) }}">{{ e.title }}</a>{% endif %}</li>{% endfor %}</ol>
+  {% else %}<section class="empty"><h2>{{ _('لا يوجد نشاط بعد') }}</h2><p class="muted">{{ _('قيّم كتابًا أو أضفه إلى مفضلتك لتبدأ.') }}</p><a class="btn" href="{{ url_for('khater.index') }}">{{ _('ابحث عن كتاب') }}</a></section>{% endif %}
+
+{% elif tab == 'settings' %}
+<div class="settings">
+  <form method="post" action="{{ url_for('pages.profile_edit') }}" class="card" novalidate>
+    <h2>{{ _('بياناتي') }}</h2>
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    {{ field('display_name', _('الاسم الظاهر'), errors, form.get('display_name'), maxlength=60) }}
+    {{ field('email', _('البريد الإلكتروني'), errors, form.get('email'), type='email') }}
+    {{ field('city', _('المدينة'), errors, form.get('city'), required=False, maxlength=60) }}
+    <div class="field {% if errors.get('bio') %}has-error{% endif %}"><label for="f-bio">{{ _('نبذة عنّي') }}</label>
+      <textarea id="f-bio" name="bio" rows="3" maxlength="400" dir="auto">{{ form.get('bio') }}</textarea>
+      {% if errors.get('bio') %}<small class="error">{{ errors['bio'] }}</small>{% endif %}</div>
+    {{ field('yearly_goal', _('هدف القراءة السنوي (عدد الكتب)'), errors, form.get('yearly_goal'), type='number', required=False) }}
+    <p class="label">{{ _('لون الصورة الرمزية') }}</p>
+    <div class="swatches">{% for c in colors %}<label class="swatch {{ c|avatar_class }}"><input type="radio" name="avatar_color" value="{{ c }}" {% if form.get('avatar_color') == c %}checked{% endif %}><span class="sr">{{ c }}</span></label>{% endfor %}</div>
+    <button class="btn gold" type="submit">{{ _('حفظ التغييرات') }}</button>
+  </form>
+  <form method="post" action="{{ url_for('pages.change_password') }}" class="card" novalidate>
+    <h2>{{ _('تغيير كلمة المرور') }}</h2>
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <div class="field"><label for="cp">{{ _('الحالية') }}</label><input id="cp" name="current_password" type="password" autocomplete="current-password" required dir="ltr"></div>
+    <div class="field"><label for="np">{{ _('الجديدة') }}</label><input id="np" name="new_password" type="password" autocomplete="new-password" required dir="ltr"></div>
+    <div class="field"><label for="np2">{{ _('تأكيد الجديدة') }}</label><input id="np2" name="new_password2" type="password" autocomplete="new-password" required dir="ltr"></div>
+    <button class="btn" type="submit">{{ _('تغيير') }}</button>
+  </form>
+  <div class="card">
+    <h2>{{ _('بياناتي وخصوصيتي') }}</h2>
+    <p class="muted">{{ _('يمكنك تنزيل نسخة من كل بياناتك أو حذف حسابك نهائيًا.') }}</p>
+    <p><a class="btn ghost" href="{{ url_for('pages.profile_export') }}">{{ _('تنزيل بياناتي (JSON)') }}</a></p>
+    <form method="post" action="{{ url_for('pages.delete_account') }}" data-confirm="{{ _('سيُحذف حسابك وكل بياناتك نهائيًا. هل أنت متأكد؟') }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <div class="field"><label for="dp">{{ _('كلمة المرور لتأكيد الحذف') }}</label><input id="dp" name="password" type="password" required dir="ltr" autocomplete="current-password"></div>
+      <button class="btn danger" type="submit">{{ _('حذف حسابي') }}</button>
+    </form>
+  </div>
+</div>
+
+{% else %}
+  {% if tab == 'read' and stats.unrated_read %}<p class="flash info">{{ _('لديك {n} {noun} أنهيتها دون تقييم. اضغط «قيّمه الآن» على أي كتاب لتحسين توصياتك.', n=stats.unrated_read|string|ar, noun=_('كتاب') if stats.unrated_read == 1 else _('كتب')) }}</p>{% endif %}
+  {% if tab == 'hidden' %}<p class="muted">{{ _('كتب أخفيتها من توصياتك الشخصية فقط. تبقى في المكتبة وفي البحث، ويمكنك إعادتها في أي وقت.') }}</p>{% endif %}
+  {% if shelf %}<div class="grid">{% for b in shelf %}{{ book_card(b, reasons=False, hide=('restore' if tab == 'hidden' else none)) }}{% endfor %}</div>
+  {% elif tab == 'hidden' %}<section class="empty"><h2>{{ _('لم تُخفِ أي كتاب') }}</h2><p class="muted">{{ _('اضغط «لا يهمني» على أي كتاب موصى به لتخفيه من توصياتك.') }}</p></section>
+  {% else %}<section class="empty"><h2>{{ _('لا توجد كتب هنا بعد') }}</h2><p class="muted">{{ _('ابدأ بتقييم الكتب أو إضافتها إلى مفضلتك.') }}</p><a class="btn gold" href="{{ url_for('pages.recommendations') }}">{{ _('اكتشف كتبًا') }}</a></section>{% endif %}
+{% endif %}
+{% endblock %}

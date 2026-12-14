@@ -1,0 +1,1363 @@
+2026-12-11 15:26:18,228 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-11 15:26:18,229 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-11 15:26:22,487 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:26:22] "GET / HTTP/1.1" 200 -
+2026-12-11 15:26:22,628 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:26:22] "GET /static/css/app.css HTTP/1.1" 200 -
+2026-12-11 15:26:22,637 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:26:22] "GET /static/css/theme-brown.css HTTP/1.1" 200 -
+2026-12-11 15:26:22,706 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:26:22] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-12-11 15:26:22,999 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:26:22] "GET /static/img/favicon.svg?v=2 HTTP/1.1" 200 -
+2026-12-11 15:27:16,371 INFO sentence_transformers.base.model: No device provided, using cpu
+2026-12-11 15:27:16,748 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-11 15:27:16,767 INFO sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+2026-12-11 15:27:18,138 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-11 15:27:18,306 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-11 15:27:19,424 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-11 15:27:20,153 INFO horoof.services.khater: khater: semantic mode (3176 books)
+2026-12-11 15:27:20,214 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:27:20] "GET /khater HTTP/1.1" 200 -
+2026-12-11 15:27:20,280 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:27:20] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-11 15:27:20,288 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:27:20] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-11 15:27:20,296 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:27:20] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-11 15:27:24,859 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:27:24] "GET /khater?q=أريد+تنظيم+وقتي+والتخلص+من+التسويف HTTP/1.1" 200 -
+2026-12-11 15:27:24,876 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:27:24] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-11 15:27:24,891 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:27:24] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-11 15:27:24,912 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:27:24] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-11 15:27:36,639 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:27:36] "GET / HTTP/1.1" 200 -
+2026-12-11 15:27:36,658 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:27:36] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-11 15:27:36,662 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:27:36] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-11 15:27:36,670 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:27:36] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-11 15:42:16,233 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-11 15:42:16,234 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-11 15:42:16,237 INFO werkzeug:  * Restarting with stat
+2026-12-11 15:42:19,965 WARNING werkzeug:  * Debugger is active!
+2026-12-11 15:42:19,978 INFO werkzeug:  * Debugger PIN: 120-152-379
+2026-12-11 15:43:02,397 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:02] "GET / HTTP/1.1" 200 -
+2026-12-11 15:43:02,961 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:02] "GET / HTTP/1.1" 200 -
+2026-12-11 15:43:03,614 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:03] "GET /static/css/app.css HTTP/1.1" 200 -
+2026-12-11 15:43:03,616 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:03] "GET /static/css/theme-brown.css HTTP/1.1" 200 -
+2026-12-11 15:43:03,625 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:03] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-12-11 15:43:03,871 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:03] "GET /static/img/favicon.svg?v=2 HTTP/1.1" 200 -
+2026-12-11 15:43:11,156 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:11] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-11 15:43:27,756 INFO sentence_transformers.base.model: No device provided, using cpu
+2026-12-11 15:43:28,164 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-11 15:43:28,173 INFO sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+2026-12-11 15:43:31,575 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-11 15:43:31,743 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-11 15:43:33,037 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-11 15:43:33,689 INFO horoof.services.khater: khater: semantic mode (3176 books)
+2026-12-11 15:43:33,715 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:33] "GET /khater HTTP/1.1" 200 -
+2026-12-11 15:43:33,849 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:33] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-11 15:43:33,850 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:33] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-11 15:43:33,857 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:33] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-11 15:43:39,946 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:39] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-11 15:43:40,007 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:40] "GET /khater?q=قصة+غموض+وجريمة+في+قرية+صغيرة HTTP/1.1" 200 -
+2026-12-11 15:43:40,064 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:40] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-11 15:43:40,066 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:40] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-11 15:43:40,066 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:40] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-11 15:43:40,127 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:40] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-11 15:43:47,243 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:47] "GET /khater?q=قصة+غموض+وجريمة+في+قرية+صغيرة&fmt=paper&lang=&category= HTTP/1.1" 200 -
+2026-12-11 15:43:47,307 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:47] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-11 15:43:47,316 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:47] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-11 15:43:47,316 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:47] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-11 15:43:47,551 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:47] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-11 15:43:56,926 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:56] "GET /books/107 HTTP/1.1" 200 -
+2026-12-11 15:43:56,971 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:56] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-11 15:43:56,982 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:56] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-11 15:43:56,991 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:56] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-11 15:43:57,044 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:43:57] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-11 15:44:13,878 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:44:13] "GET / HTTP/1.1" 200 -
+2026-12-11 15:44:13,922 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:44:13] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-11 15:44:13,926 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:44:13] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-11 15:44:13,934 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:44:13] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-11 15:44:13,971 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:44:13] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-11 15:45:43,619 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-11 15:45:43,620 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-11 15:45:47,203 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:45:47] "GET / HTTP/1.1" 200 -
+2026-12-11 15:45:47,312 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:45:47] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-11 15:45:47,327 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:45:47] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-11 15:45:47,330 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:45:47] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-11 15:46:02,481 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:46:02] "GET / HTTP/1.1" 200 -
+2026-12-11 15:46:02,512 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:46:02] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-11 15:46:02,516 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:46:02] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-11 15:46:02,531 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 15:46:02] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-11 22:53:57,458 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-11 22:53:57,460 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-11 22:54:02,063 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:02] "GET /static/img/favicon.svg?v=2 HTTP/1.1" 200 -
+2026-12-11 22:54:02,399 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:02] "GET / HTTP/1.1" 200 -
+2026-12-11 22:54:02,479 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:02] "GET /static/css/app.css HTTP/1.1" 200 -
+2026-12-11 22:54:02,491 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:02] "GET /static/css/theme-brown.css HTTP/1.1" 200 -
+2026-12-11 22:54:02,494 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:02] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-12-11 22:54:04,666 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:04] "GET / HTTP/1.1" 200 -
+2026-12-11 22:54:04,716 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:04] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-11 22:54:04,717 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:04] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-11 22:54:04,726 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:04] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-11 22:54:04,770 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:04] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-11 22:54:09,411 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:09] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-11 22:54:22,723 INFO sentence_transformers.base.model: No device provided, using cpu
+2026-12-11 22:54:23,766 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-11 22:54:23,771 INFO sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+2026-12-11 22:54:25,714 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-11 22:54:26,292 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-11 22:54:27,962 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-11 22:54:28,792 INFO horoof.services.khater: khater: semantic mode (3176 books)
+2026-12-11 22:54:28,836 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:28] "GET /khater HTTP/1.1" 200 -
+2026-12-11 22:54:28,923 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:28] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-11 22:54:28,927 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:28] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-11 22:54:28,934 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:28] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-11 22:54:31,297 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:31] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-11 22:54:31,378 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:31] "GET /khater?q=أريد+تنظيم+وقتي+والتخلص+من+التسويف HTTP/1.1" 200 -
+2026-12-11 22:54:31,441 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:31] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-11 22:54:31,455 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:31] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-11 22:54:31,464 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:31] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-11 22:54:31,737 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:31] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-11 22:54:32,558 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:32] "GET /books/2785 HTTP/1.1" 200 -
+2026-12-11 22:54:32,619 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:32] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-11 22:54:32,622 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:32] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-11 22:54:32,627 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:32] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-11 22:54:32,723 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:32] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-11 22:54:36,484 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:36] "GET /goals HTTP/1.1" 200 -
+2026-12-11 22:54:36,542 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:36] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-11 22:54:36,544 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:36] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-11 22:54:36,545 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:36] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-11 22:54:36,592 INFO werkzeug: 127.0.0.1 - - [11/Dec/2026 22:54:36] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 15:43:12,309 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-12 15:43:12,311 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-12 15:43:45,952 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:43:45] "GET / HTTP/1.1" 200 -
+2026-12-12 15:43:46,345 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:43:46] "GET /static/css/theme-brown.css HTTP/1.1" 200 -
+2026-12-12 15:43:46,352 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:43:46] "GET /static/css/app.css HTTP/1.1" 200 -
+2026-12-12 15:43:46,654 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:43:46] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-12-12 15:43:47,145 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:43:47] "GET /static/img/favicon.svg?v=2 HTTP/1.1" 200 -
+2026-12-12 15:43:58,040 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:43:58] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 15:44:07,404 INFO sentence_transformers.base.model: No device provided, using cpu
+2026-12-12 15:44:07,747 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 15:44:08,048 INFO sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+2026-12-12 15:44:10,310 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-12 15:44:10,494 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-12 15:44:13,877 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 15:44:15,099 INFO horoof.services.khater: khater: semantic mode (3176 books)
+2026-12-12 15:44:15,211 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:15] "GET /khater HTTP/1.1" 200 -
+2026-12-12 15:44:15,340 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:15] "GET /khater?q=حاجة+رعب+خيالية&fmt=ebook&lang=&category= HTTP/1.1" 200 -
+2026-12-12 15:44:15,375 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:15] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 15:44:15,377 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:15] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 15:44:15,401 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:15] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 15:44:20,223 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:20] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 15:44:20,288 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:20] "GET /khater?q=رواية+حب+حزينة+عن+الغربة HTTP/1.1" 200 -
+2026-12-12 15:44:20,358 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:20] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 15:44:20,374 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:20] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 15:44:20,376 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:20] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 15:44:20,507 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:20] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 15:44:27,636 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:27] "GET /khater?q=رواية+حب+حزينة+عن+الغربة&fmt=audiobook&lang=&category= HTTP/1.1" 200 -
+2026-12-12 15:44:27,692 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:27] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 15:44:27,693 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:27] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 15:44:27,698 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:27] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 15:44:27,793 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:27] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 15:44:57,385 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:57] "GET /khater?q=رواية&fmt=audiobook&lang=&category=رعب+وتشويق HTTP/1.1" 200 -
+2026-12-12 15:44:57,458 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:57] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 15:44:57,467 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:57] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 15:44:57,470 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:57] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 15:44:57,541 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 15:44:57] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:11:02,410 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-12 16:11:02,412 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-12 16:11:30,085 INFO sentence_transformers.base.model: No device provided, using cpu
+2026-12-12 16:11:30,442 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 16:11:30,483 INFO sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+2026-12-12 16:11:32,566 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-12 16:11:32,771 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-12 16:11:34,970 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 16:11:36,206 INFO horoof.services.khater: khater: semantic mode (3176 books)
+2026-12-12 16:11:36,504 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:36] "GET /khater?q=رواية&fmt=audiobook&lang=&category=رعب+وتشويق HTTP/1.1" 200 -
+2026-12-12 16:11:36,812 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:36] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:11:36,815 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:36] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:11:36,817 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:36] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:11:36,894 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:36] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:11:39,678 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:39] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:11:40,869 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:40] "GET / HTTP/1.1" 200 -
+2026-12-12 16:11:40,980 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:40] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:11:40,984 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:40] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:11:40,998 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:40] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:11:41,221 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:41] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:11:47,951 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:47] "GET /goals HTTP/1.1" 200 -
+2026-12-12 16:11:48,032 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:48] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:11:48,034 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:48] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:11:48,048 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:48] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:11:48,125 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:48] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:11:51,155 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:51] "GET /login HTTP/1.1" 200 -
+2026-12-12 16:11:51,231 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:51] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:11:51,238 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:51] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:11:51,251 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:51] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:11:51,311 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:51] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:11:51,331 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:11:51] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:12:04,507 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:04] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2026-12-12 16:12:04,579 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:04] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:12:04,595 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:04] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:12:04,607 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:04] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:12:04,665 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:04] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:12:16,597 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:16] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2026-12-12 16:12:16,675 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:16] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:12:16,682 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:16] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:12:16,686 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:16] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:12:16,738 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:16] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:12:36,013 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:36] "GET /register HTTP/1.1" 200 -
+2026-12-12 16:12:36,099 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:36] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:12:36,104 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:36] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:12:36,115 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:36] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:12:36,176 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:36] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:12:36,190 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:36] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:12:51,795 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:51] "GET /login HTTP/1.1" 200 -
+2026-12-12 16:12:51,883 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:51] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:12:51,892 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:51] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:12:51,896 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:51] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:12:51,963 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:12:51] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:13:07,475 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:07] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-12-12 16:13:07,523 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:07] "GET / HTTP/1.1" 200 -
+2026-12-12 16:13:07,611 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:07] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:07,613 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:07] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:07,616 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:07] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:13:07,687 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:07] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:13:12,831 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:12] "GET /goals HTTP/1.1" 200 -
+2026-12-12 16:13:12,927 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:12] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:12,949 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:12] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:13:12,962 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:12] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:13,024 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:13] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:13:16,220 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:16] "GET /profile HTTP/1.1" 200 -
+2026-12-12 16:13:16,299 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:16] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:16,303 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:16] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:16,316 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:16] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:13:16,376 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:16] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:13:16,389 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:16] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:13:21,494 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:21] "GET /profile?tab=favorites HTTP/1.1" 200 -
+2026-12-12 16:13:21,579 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:21] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:21,590 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:21] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:21,594 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:21] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:13:21,660 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:21] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:13:25,995 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:25] "GET /khater HTTP/1.1" 200 -
+2026-12-12 16:13:26,093 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:26] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:26,097 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:26] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:26,110 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:26] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:13:26,178 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:26] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:13:32,595 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:32] "GET /khater?q=قصة+غموض+وجريمة+في+قرية+صغيرة HTTP/1.1" 200 -
+2026-12-12 16:13:32,679 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:32] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:32,681 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:32] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:32,684 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:32] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:13:32,760 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:32] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:13:34,547 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:34] "GET /books/1714 HTTP/1.1" 200 -
+2026-12-12 16:13:34,631 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:34] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:34,632 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:34] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:34,636 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:34] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:13:34,747 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:34] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:13:38,060 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:38] "GET /khater?category=بوليسي+وغموض HTTP/1.1" 200 -
+2026-12-12 16:13:38,143 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:38] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:38,145 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:38] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:38,149 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:38] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:13:38,211 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:38] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:13:51,043 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:51] "GET /khater?q=v,hdm&fmt=&lang=&category=بوليسي+وغموض HTTP/1.1" 200 -
+2026-12-12 16:13:51,122 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:51] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:51,141 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:51] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:51,148 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:51] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:13:51,388 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:51] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:13:54,540 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:54] "GET /books/1717 HTTP/1.1" 200 -
+2026-12-12 16:13:54,626 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:54] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:54,629 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:54] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:13:54,633 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:54] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:13:54,699 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:54] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:13:58,839 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:13:58] "POST /api/status HTTP/1.1" 200 -
+2026-12-12 16:14:01,810 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:01] "GET /books/1507 HTTP/1.1" 200 -
+2026-12-12 16:14:01,901 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:01] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:01,903 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:01] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:01,908 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:01] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:14:01,981 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:01] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:14:03,489 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:03] "POST /api/status HTTP/1.1" 200 -
+2026-12-12 16:14:06,761 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:06] "GET /books/2281 HTTP/1.1" 200 -
+2026-12-12 16:14:06,844 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:06] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:06,860 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:06] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:06,863 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:06] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:14:06,939 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:06] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:14:08,846 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:08] "POST /api/status HTTP/1.1" 200 -
+2026-12-12 16:14:17,577 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:17] "POST /api/rate HTTP/1.1" 200 -
+2026-12-12 16:14:24,598 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:24] "GET /books/1479 HTTP/1.1" 200 -
+2026-12-12 16:14:24,686 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:24] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:24,691 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:24] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:24,709 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:24] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:14:24,775 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:24] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:14:28,691 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:28] "POST /api/status HTTP/1.1" 200 -
+2026-12-12 16:14:31,338 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:31] "GET /profile HTTP/1.1" 200 -
+2026-12-12 16:14:31,418 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:31] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:31,419 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:31] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:31,422 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:31] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:14:31,490 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:31] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:14:45,048 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:45] "GET /profile?tab=read HTTP/1.1" 200 -
+2026-12-12 16:14:45,133 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:45] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:45,136 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:45] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:45,140 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:45] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:14:45,193 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:45] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:14:45,208 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:45] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:14:47,132 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:47] "GET /profile?tab=reading HTTP/1.1" 200 -
+2026-12-12 16:14:47,211 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:47] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:47,220 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:47] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:47,224 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:47] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:14:47,276 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:47] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:14:47,291 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:47] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:14:48,927 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:48] "GET /profile?tab=want HTTP/1.1" 200 -
+2026-12-12 16:14:49,003 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:49] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:49,005 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:49] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:49,010 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:49] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:14:49,073 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:49] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:14:50,762 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:50] "GET /profile?tab=rated HTTP/1.1" 200 -
+2026-12-12 16:14:50,843 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:50] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:50,848 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:50] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:50,855 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:50] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:14:50,946 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:50] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:14:50,989 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:50] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:14:52,693 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:52] "GET /profile?tab=hidden HTTP/1.1" 200 -
+2026-12-12 16:14:52,786 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:52] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:52,789 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:52] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:52,792 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:52] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:14:52,848 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:52] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:14:52,862 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:52] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:14:54,302 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:54] "GET /profile?tab=history HTTP/1.1" 200 -
+2026-12-12 16:14:54,384 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:54] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:54,391 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:54] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:54,413 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:54] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:14:54,455 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:54] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:14:54,477 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:54] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:14:57,058 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:57] "GET /profile?tab=history HTTP/1.1" 200 -
+2026-12-12 16:14:57,134 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:57] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:57,138 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:57] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:57,140 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:57] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:14:57,182 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:57] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:14:58,996 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:58] "GET /profile?tab=settings HTTP/1.1" 200 -
+2026-12-12 16:14:59,083 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:59] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:59,089 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:59] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:14:59,099 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:59] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:14:59,181 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:59] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:14:59,195 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:14:59] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:15:25,756 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:15:25] "[32mPOST /profile/edit HTTP/1.1[0m" 302 -
+2026-12-12 16:15:25,784 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:15:25] "GET /profile?tab=settings HTTP/1.1" 200 -
+2026-12-12 16:15:25,875 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:15:25] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:15:25,887 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:15:25] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:15:25,891 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:15:25] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:15:25,948 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:15:25] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:15:44,077 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:15:44] "GET / HTTP/1.1" 200 -
+2026-12-12 16:15:44,163 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:15:44] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:15:44,165 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:15:44] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:15:44,168 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:15:44] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:15:44,332 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:15:44] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:15:51,932 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:15:51] "GET /books/2068 HTTP/1.1" 200 -
+2026-12-12 16:15:52,024 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:15:52] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:15:52,027 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:15:52] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:15:52,031 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:15:52] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:15:52,126 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:15:52] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:16:06,529 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:16:06] "GET /books/2576 HTTP/1.1" 200 -
+2026-12-12 16:16:06,621 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:16:06] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:16:06,623 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:16:06] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:16:06,633 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:16:06] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:16:06,720 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:16:06] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 16:32:37,235 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:32:37] "GET /books/2576 HTTP/1.1" 200 -
+2026-12-12 16:32:37,303 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:32:37] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 16:32:37,313 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:32:37] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 16:32:37,358 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:32:37] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 16:32:37,441 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 16:32:37] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:15:59,603 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-12 17:15:59,604 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-12 17:16:07,561 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:07] "GET /books/2576 HTTP/1.1" 200 -
+2026-12-12 17:16:07,722 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:07] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:16:07,732 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:07] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:16:07,758 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:07] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:16:07,890 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:07] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:16:10,433 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:10] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:16:10,470 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:10] "GET / HTTP/1.1" 200 -
+2026-12-12 17:16:10,517 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:10] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:16:10,517 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:10] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:16:10,519 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:10] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:16:10,618 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:10] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:16:44,201 INFO sentence_transformers.base.model: No device provided, using cpu
+2026-12-12 17:16:44,628 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 17:16:44,657 INFO sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+2026-12-12 17:16:46,130 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-12 17:16:46,299 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-12 17:16:49,172 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 17:16:52,844 INFO horoof.services.khater: khater: semantic mode (3176 books)
+2026-12-12 17:16:52,892 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:52] "GET /khater HTTP/1.1" 200 -
+2026-12-12 17:16:52,894 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:52] "GET /khater HTTP/1.1" 200 -
+2026-12-12 17:16:52,940 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:52] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:16:52,943 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:52] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:16:52,960 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:52] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:16:56,306 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:56] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:16:56,357 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:56] "GET /khater?q=قصة+غموض+وجريمة+في+قرية+صغيرة HTTP/1.1" 200 -
+2026-12-12 17:16:56,411 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:56] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:16:56,412 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:56] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:16:56,422 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:56] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:16:56,506 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:16:56] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:17:15,313 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:15] "GET /khater?q=قصة+غموض+وجريمة+في+قرية+صغيرة HTTP/1.1" 200 -
+2026-12-12 17:17:15,364 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:15] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:15,370 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:15] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:15,381 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:15] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:17:15,425 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:15] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:17:16,461 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:16] "GET /khater?q=قصة+غموض+وجريمة+في+قرية+صغيرة HTTP/1.1" 200 -
+2026-12-12 17:17:16,500 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:16] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:16,500 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:16] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:16,502 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:16] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:17:16,549 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:16] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:17:16,944 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:16] "GET /khater?q=قصة+غموض+وجريمة+في+قرية+صغيرة HTTP/1.1" 200 -
+2026-12-12 17:17:16,988 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:16] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:16,991 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:16] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:16,992 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:16] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:17:17,036 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:17] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:17:17,167 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:17] "GET /khater?q=قصة+غموض+وجريمة+في+قرية+صغيرة HTTP/1.1" 200 -
+2026-12-12 17:17:17,205 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:17] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:17,209 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:17] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:17:17,224 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:17] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:17,265 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:17] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:17:18,910 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:18] "GET /books/1376 HTTP/1.1" 200 -
+2026-12-12 17:17:18,918 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:18] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:17:18,978 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:18] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:18,992 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:18] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:19,007 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:19] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:17:23,041 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:23] "GET /books/1376 HTTP/1.1" 200 -
+2026-12-12 17:17:23,078 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:23] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:23,085 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:23] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:23,088 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:23] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:17:23,121 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:23] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:17:23,909 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:23] "GET /books/1376 HTTP/1.1" 200 -
+2026-12-12 17:17:23,947 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:23] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:23,949 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:23] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:23,959 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:23] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:17:23,990 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:23] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:17:32,158 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:32] "GET /books/1376 HTTP/1.1" 200 -
+2026-12-12 17:17:32,211 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:32] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:32,215 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:32] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:32,219 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:32] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:17:32,256 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:32] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:17:32,812 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:32] "GET /books/1376 HTTP/1.1" 200 -
+2026-12-12 17:17:32,859 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:32] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:32,862 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:32] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:17:32,873 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:32] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:32,916 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:32] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:17:33,085 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:33] "GET /books/1376 HTTP/1.1" 200 -
+2026-12-12 17:17:33,131 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:33] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:33,133 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:33] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:33,135 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:33] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:17:33,184 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:33] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:17:33,263 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:33] "GET /books/1376 HTTP/1.1" 200 -
+2026-12-12 17:17:33,325 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:33] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:33,337 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:33] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:17:33,340 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:33] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:33,404 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:33] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:17:35,170 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:35] "GET /books/1511 HTTP/1.1" 200 -
+2026-12-12 17:17:35,177 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:35] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:17:35,245 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:35] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:35,247 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:35] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:35,249 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:35] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:17:40,762 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:40] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:17:40,774 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:40] "GET /books/1678 HTTP/1.1" 200 -
+2026-12-12 17:17:40,823 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:40] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:40,825 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:40] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:17:40,826 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:40] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:17:40,860 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:17:40] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:19:43,543 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:19:43] "GET /khater?q=قصة+غموض+وجريمة+في+قرية+صغيرة&fmt=&lang=en&category= HTTP/1.1" 200 -
+2026-12-12 17:19:43,599 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:19:43] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:19:43,600 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:19:43] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:19:43,611 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:19:43] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:19:43,688 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:19:43] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:38:09,503 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-12 17:38:09,504 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-12 17:38:14,906 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:38:14] "GET / HTTP/1.1" 200 -
+2026-12-12 17:38:15,080 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:38:15] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:38:15,081 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:38:15] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:38:15,083 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:38:15] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:38:15,386 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:38:15] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:38:17,358 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:38:17] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:38:27,599 INFO sentence_transformers.base.model: No device provided, using cpu
+2026-12-12 17:38:29,406 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 17:38:29,412 INFO sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+2026-12-12 17:38:30,701 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-12 17:38:30,874 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-12 17:38:32,391 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 17:38:33,067 INFO horoof.services.khater: khater: semantic mode (3176 books)
+2026-12-12 17:38:33,095 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:38:33] "GET /khater HTTP/1.1" 200 -
+2026-12-12 17:38:33,151 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:38:33] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:38:33,152 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:38:33] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:38:33,157 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:38:33] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:38:45,814 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:38:45] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 17:38:45,866 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:38:45] "GET /khater?q=قصة+غموض+وجريمة+في+قرية+صغيرة HTTP/1.1" 200 -
+2026-12-12 17:38:45,919 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:38:45] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 17:38:45,922 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:38:45] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 17:38:45,933 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:38:45] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 17:38:46,027 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 17:38:46] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 18:01:55,029 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 18:01:55] "GET /books/1375 HTTP/1.1" 200 -
+2026-12-12 18:01:55,091 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 18:01:55] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 18:01:55,093 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 18:01:55] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 18:01:55,096 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 18:01:55] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:11:26,952 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-12 19:11:26,952 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-12 19:11:52,282 INFO sentence_transformers.base.model: No device provided, using cpu
+2026-12-12 19:11:55,779 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 19:11:55,788 INFO sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+2026-12-12 19:11:59,362 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-12 19:11:59,563 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-12 19:12:01,854 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 19:12:02,706 INFO horoof.services.khater: khater: semantic mode (3176 books)
+2026-12-12 19:12:02,904 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:02] "GET /khater?q=قصة+غموض+وجريمة+في+قرية+صغيرة HTTP/1.1" 200 -
+2026-12-12 19:12:03,250 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:03] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:12:03,252 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:03] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:12:03,264 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:03] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:12:03,421 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:03] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:12:14,135 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:14] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:12:14,451 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:14] "GET / HTTP/1.1" 200 -
+2026-12-12 19:12:14,519 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:14] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:12:14,521 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:14] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:12:14,523 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:14] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:12:14,651 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:14] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:12:21,176 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:21] "GET /khater HTTP/1.1" 200 -
+2026-12-12 19:12:21,231 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:21] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:12:21,233 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:21] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:12:21,236 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:21] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:12:21,304 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:21] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:12:22,951 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:22] "GET /khater?q=قصة+غموض+وجريمة+في+قرية+صغيرة HTTP/1.1" 200 -
+2026-12-12 19:12:23,014 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:23] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:12:23,017 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:23] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:12:23,032 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:23] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:12:23,092 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:12:23] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:38:19,281 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-12 19:38:19,281 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-12 19:38:37,001 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:37] "GET / HTTP/1.1" 200 -
+2026-12-12 19:38:37,206 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:37] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:38:37,207 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:37] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:38:37,213 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:37] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:38:37,298 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:37] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:38:37,307 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:37] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:38:37,490 INFO sentence_transformers.base.model: No device provided, using cpu
+2026-12-12 19:38:37,742 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 19:38:37,746 INFO sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+2026-12-12 19:38:39,317 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:39] "GET / HTTP/1.1" 200 -
+2026-12-12 19:38:39,339 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-12 19:38:39,388 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:39] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:38:39,394 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:39] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:38:39,421 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:39] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:38:39,466 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:39] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:38:39,474 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:39] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:38:39,525 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-12 19:38:42,914 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 19:38:44,085 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:44] "GET / HTTP/1.1" 200 -
+2026-12-12 19:38:46,365 INFO horoof.services.khater: khater: semantic mode (3176 books)
+2026-12-12 19:38:46,416 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:46] "GET /khater HTTP/1.1" 200 -
+2026-12-12 19:38:46,485 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:46] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:38:46,494 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:46] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:38:46,497 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:46] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:38:46,569 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:46] "GET /khater?q=قصة+غموض+وجريمة+في+قرية+صغيرة HTTP/1.1" 200 -
+2026-12-12 19:38:46,573 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:46] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:38:46,582 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:46] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:38:48,920 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:48] "GET /khater?q=قصة+غموض+وجريمة+في+قرية+صغيرة HTTP/1.1" 200 -
+2026-12-12 19:38:48,983 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:48] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:38:48,991 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:48] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:38:48,998 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:48] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:38:49,054 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:38:49] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:39:04,011 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:39:04] "GET /books/1388 HTTP/1.1" 200 -
+2026-12-12 19:39:04,080 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:39:04] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:39:04,089 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:39:04] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:39:04,092 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:39:04] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:39:04,173 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:39:04] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:39:54,694 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:39:54] "GET /books/1515 HTTP/1.1" 200 -
+2026-12-12 19:39:54,751 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:39:54] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:39:54,754 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:39:54] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:39:54,759 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:39:54] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:39:54,807 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:39:54] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:46:52,761 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:46:52] "GET /goals HTTP/1.1" 200 -
+2026-12-12 19:46:52,838 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:46:52] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:46:52,840 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:46:52] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:46:52,841 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:46:52] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:46:54,471 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:46:54] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:46:59,718 INFO sentence_transformers.base.model: No device provided, using cpu
+2026-12-12 19:47:00,049 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 19:47:00,080 INFO sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+2026-12-12 19:47:01,910 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-12 19:47:02,093 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-12 19:47:04,803 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 19:47:06,629 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:47:06] "GET /recommendations?mine=0&goals=skill HTTP/1.1" 200 -
+2026-12-12 19:47:06,700 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:47:06] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:47:06,710 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:47:06] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:47:06,724 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:47:06] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:47:11,567 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:47:11] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:47:11,597 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:47:11] "GET /books/1951 HTTP/1.1" 200 -
+2026-12-12 19:47:11,667 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:47:11] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:47:11,667 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:47:11] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:47:11,669 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:47:11] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:47:11,739 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:47:11] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:51:37,888 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-12 19:51:37,888 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-12 19:51:42,367 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:51:42] "GET / HTTP/1.1" 200 -
+2026-12-12 19:51:42,546 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:51:42] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:51:42,558 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:51:42] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:51:42,560 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:51:42] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:51:42,678 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:51:42] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:51:45,050 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:51:45] "GET / HTTP/1.1" 200 -
+2026-12-12 19:51:45,333 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:51:45] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:51:45,335 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:51:45] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:51:45,337 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:51:45] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:51:45,843 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:51:45] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:51:45,923 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:51:45] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:51:55,356 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:51:55] "GET /books/113 HTTP/1.1" 200 -
+2026-12-12 19:51:55,414 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:51:55] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:51:55,415 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:51:55] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:51:55,424 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:51:55] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:51:55,499 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:51:55] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:52:19,399 INFO sentence_transformers.base.model: No device provided, using cpu
+2026-12-12 19:52:20,299 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 19:52:20,305 INFO sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+2026-12-12 19:52:22,473 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-12 19:52:22,781 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-12 19:52:24,538 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 19:52:25,315 INFO horoof.services.khater: khater: semantic mode (3176 books)
+2026-12-12 19:52:25,350 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:25] "GET /khater HTTP/1.1" 200 -
+2026-12-12 19:52:25,445 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:25] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:52:25,450 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:25] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:52:25,473 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:25] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:52:25,525 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:25] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:52:27,973 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:27] "GET /khater?q=قصة+غموض+وجريمة+في+قرية+صغيرة HTTP/1.1" 200 -
+2026-12-12 19:52:28,054 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:28] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:52:28,061 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:28] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:52:28,068 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:28] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:52:28,136 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:28] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:52:33,495 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:33] "GET / HTTP/1.1" 200 -
+2026-12-12 19:52:33,560 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:33] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:52:33,565 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:33] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:52:33,569 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:33] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:52:33,624 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:33] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:52:36,516 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:36] "GET /books/2576 HTTP/1.1" 200 -
+2026-12-12 19:52:36,577 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:36] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:52:36,579 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:36] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:52:36,587 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:36] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:52:36,647 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:36] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:52:53,643 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:53] "GET /books/2308 HTTP/1.1" 200 -
+2026-12-12 19:52:53,718 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:53] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:52:53,719 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:53] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:52:53,722 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:53] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:52:53,782 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:52:53] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:56:31,976 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-12 19:56:31,977 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-12 19:56:41,805 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:56:41] "GET / HTTP/1.1" 200 -
+2026-12-12 19:56:41,987 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:56:41] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:56:41,989 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:56:41] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:56:41,991 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:56:41] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:56:42,085 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:56:42] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:56:43,823 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:56:43] "GET /books/2576 HTTP/1.1" 200 -
+2026-12-12 19:56:43,881 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:56:43] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 19:56:43,883 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:56:43] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 19:56:43,885 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:56:43] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 19:56:43,929 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:56:43] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:57:16,225 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:57:16] "GET /books/2576 HTTP/1.1" 200 -
+2026-12-12 19:57:16,285 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:57:16] "GET /static/css/app.css HTTP/1.1" 200 -
+2026-12-12 19:57:16,285 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:57:16] "GET /static/css/theme-brown.css HTTP/1.1" 200 -
+2026-12-12 19:57:16,300 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:57:16] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-12-12 19:57:16,986 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:57:16] "GET /static/img/favicon.svg?v=2 HTTP/1.1" 200 -
+2026-12-12 19:57:16,997 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:57:16] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:58:03,334 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:58:03] "GET /books/2576 HTTP/1.1" 200 -
+2026-12-12 19:58:03,394 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:58:03] "GET /static/css/app.css HTTP/1.1" 200 -
+2026-12-12 19:58:03,397 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:58:03] "GET /static/css/theme-brown.css HTTP/1.1" 200 -
+2026-12-12 19:58:03,403 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:58:03] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-12-12 19:58:03,851 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:58:03] "GET /static/img/favicon.svg?v=2 HTTP/1.1" 200 -
+2026-12-12 19:58:03,859 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:58:03] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 19:58:04,218 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:58:04] "GET /books/2576 HTTP/1.1" 200 -
+2026-12-12 19:58:04,272 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:58:04] "GET /static/css/app.css HTTP/1.1" 200 -
+2026-12-12 19:58:04,274 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:58:04] "GET /static/css/theme-brown.css HTTP/1.1" 200 -
+2026-12-12 19:58:04,278 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:58:04] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-12-12 19:58:05,065 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:58:05] "GET /static/img/favicon.svg?v=2 HTTP/1.1" 200 -
+2026-12-12 19:58:05,074 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 19:58:05] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:00:18,404 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-12 20:00:18,405 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-12 20:00:22,180 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:22] "GET /books/2576 HTTP/1.1" 200 -
+2026-12-12 20:00:22,392 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:22] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:00:22,393 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:22] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:00:22,405 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:22] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:00:22,644 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:22] "GET /static/img/favicon.svg?v=2 HTTP/1.1" 200 -
+2026-12-12 20:00:22,652 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:22] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:00:27,616 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:27] "GET / HTTP/1.1" 200 -
+2026-12-12 20:00:27,678 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:27] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:00:27,679 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:27] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:00:27,681 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:27] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:00:27,831 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:27] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:00:30,874 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:30] "GET /books/2894 HTTP/1.1" 200 -
+2026-12-12 20:00:30,938 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:30] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:00:30,941 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:30] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:00:30,944 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:30] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:00:31,000 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:31] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:00:35,071 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:35] "GET /books/2312 HTTP/1.1" 200 -
+2026-12-12 20:00:35,132 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:35] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:00:35,133 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:35] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:00:35,136 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:35] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:00:35,194 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:35] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:00:41,286 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:41] "GET /books/2576 HTTP/1.1" 200 -
+2026-12-12 20:00:41,346 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:41] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:00:41,347 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:41] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:00:41,350 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:41] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:00:41,394 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:41] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:00:50,578 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:50] "GET / HTTP/1.1" 200 -
+2026-12-12 20:00:50,635 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:50] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:00:50,637 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:50] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:00:50,639 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:50] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:00:50,688 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:00:50] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:01:05,881 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:05] "GET /profile HTTP/1.1" 200 -
+2026-12-12 20:01:05,945 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:05] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:01:05,948 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:05] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:01:05,966 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:05] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:01:06,001 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:06] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:01:14,327 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:14] "GET / HTTP/1.1" 200 -
+2026-12-12 20:01:14,397 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:14] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:01:14,410 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:14] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:01:14,412 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:14] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:01:14,476 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:14] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:01:40,559 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:40] "GET /profile HTTP/1.1" 200 -
+2026-12-12 20:01:40,630 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:40] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:01:40,633 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:40] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:01:40,638 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:40] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:01:40,678 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:40] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:01:45,705 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:45] "GET /profile?tab=reading HTTP/1.1" 200 -
+2026-12-12 20:01:45,779 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:45] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:01:45,781 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:45] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:01:45,783 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:45] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:01:45,829 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:45] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:01:47,537 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:47] "GET /books/1507 HTTP/1.1" 200 -
+2026-12-12 20:01:47,748 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:47] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:01:47,751 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:47] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:01:47,752 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:47] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:01:47,821 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:01:47] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:01:52,820 INFO sentence_transformers.base.model: No device provided, using cpu
+2026-12-12 20:01:55,344 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 20:01:55,350 INFO sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+2026-12-12 20:01:57,081 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-12 20:01:57,748 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-12 20:01:59,649 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 20:02:00,491 INFO horoof.services.khater: khater: semantic mode (3176 books)
+2026-12-12 20:02:00,555 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:00] "GET /khater HTTP/1.1" 200 -
+2026-12-12 20:02:00,559 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:00] "GET /khater HTTP/1.1" 200 -
+2026-12-12 20:02:00,627 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:00] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:02:00,631 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:00] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:02:00,641 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:00] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:02:03,783 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:03] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:02:03,834 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:03] "GET /khater?q=قصة+غموض+وجريمة+في+قرية+صغيرة HTTP/1.1" 200 -
+2026-12-12 20:02:03,894 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:03] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:02:03,896 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:03] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:02:03,898 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:03] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:02:03,994 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:03] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:02:05,950 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:05] "GET /books/1714 HTTP/1.1" 200 -
+2026-12-12 20:02:06,215 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:06] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:02:06,216 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:06] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:02:06,218 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:06] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:02:06,335 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:06] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:02:23,564 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:23] "GET / HTTP/1.1" 200 -
+2026-12-12 20:02:23,626 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:23] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:02:23,627 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:23] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:02:23,636 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:23] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:02:23,713 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:02:23] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:05:47,562 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:05:47] "GET / HTTP/1.1" 200 -
+2026-12-12 20:05:47,644 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:05:47] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:05:47,648 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:05:47] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:05:47,664 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:05:47] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:05:47,736 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:05:47] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:05:47,756 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:05:47] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:05:50,892 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:05:50] "GET /books/2576 HTTP/1.1" 200 -
+2026-12-12 20:05:50,960 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:05:50] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:05:50,966 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:05:50] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:05:50,967 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:05:50] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:05:51,062 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:05:51] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:14:57,112 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-12 20:14:57,113 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-12 20:15:03,190 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:15:03] "GET /books/2576 HTTP/1.1" 200 -
+2026-12-12 20:15:03,432 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:15:03] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:15:03,434 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:15:03] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:15:03,436 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:15:03] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:15:03,507 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:15:03] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:15:07,729 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:15:07] "GET / HTTP/1.1" 200 -
+2026-12-12 20:15:07,788 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:15:07] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:15:07,794 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:15:07] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:15:07,812 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:15:07] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:15:12,853 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:15:12] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 20:15:12,869 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:15:12] "GET /books/2068 HTTP/1.1" 200 -
+2026-12-12 20:15:12,927 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:15:12] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 20:15:12,930 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:15:12] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 20:15:12,931 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:15:12] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 20:15:12,994 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 20:15:12] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:38:06,280 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-12 21:38:06,281 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-12 21:38:16,312 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:16] "GET / HTTP/1.1" 200 -
+2026-12-12 21:38:16,459 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:16] "GET /static/css/app.css HTTP/1.1" 200 -
+2026-12-12 21:38:16,468 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:16] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:38:16,470 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:16] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:38:16,598 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:16] "GET / HTTP/1.1" 200 -
+2026-12-12 21:38:16,652 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:16] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:38:16,661 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:16] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:38:16,670 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:16] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:38:16,940 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:16] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:38:22,770 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:22] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:38:22,811 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:22] "GET /books/2576 HTTP/1.1" 200 -
+2026-12-12 21:38:22,859 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:22] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:38:22,861 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:22] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:38:22,865 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:22] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:38:22,936 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:22] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:38:41,773 INFO sentence_transformers.base.model: No device provided, using cpu
+2026-12-12 21:38:42,308 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 21:38:42,319 INFO sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+2026-12-12 21:38:44,145 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-12 21:38:44,319 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-12 21:38:46,517 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 21:38:47,662 INFO horoof.services.khater: khater: semantic mode (3176 books)
+2026-12-12 21:38:47,727 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:47] "GET /khater HTTP/1.1" 200 -
+2026-12-12 21:38:47,834 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:47] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:38:47,837 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:47] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:38:47,847 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:47] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:38:47,949 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:38:47] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:39:07,705 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:39:07] "GET /khater?q=قصة+غموض+وجريمة+في+قرية+صغيرة HTTP/1.1" 200 -
+2026-12-12 21:39:07,760 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:39:07] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:39:07,767 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:39:07] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:39:07,787 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:39:07] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:39:07,878 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:39:07] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:39:13,123 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:39:13] "GET /books/1420 HTTP/1.1" 200 -
+2026-12-12 21:39:13,181 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:39:13] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:39:13,184 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:39:13] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:39:13,198 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:39:13] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:39:13,247 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:39:13] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:46:28,551 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-12 21:46:28,551 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-12 21:46:32,168 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:32] "GET /books/1420 HTTP/1.1" 200 -
+2026-12-12 21:46:32,370 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:32] "GET /static/css/app.css HTTP/1.1" 200 -
+2026-12-12 21:46:32,370 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:32] "GET /static/css/theme-brown.css HTTP/1.1" 200 -
+2026-12-12 21:46:32,371 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:32] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-12-12 21:46:32,895 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:32] "GET /static/img/favicon.svg?v=2 HTTP/1.1" 200 -
+2026-12-12 21:46:32,917 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:32] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:46:33,579 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:33] "GET / HTTP/1.1" 200 -
+2026-12-12 21:46:34,021 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:34] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:46:34,022 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:34] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:46:34,023 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:34] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:46:34,141 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:34] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:46:36,834 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:36] "GET /goals HTTP/1.1" 200 -
+2026-12-12 21:46:36,881 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:36] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:46:36,883 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:36] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:46:36,897 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:36] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:46:36,931 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:36] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:46:39,945 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:39] "GET /profile HTTP/1.1" 200 -
+2026-12-12 21:46:40,005 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:40] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:46:40,007 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:40] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:46:40,009 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:40] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:46:40,076 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:40] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:46:41,912 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:41] "GET /profile?tab=read HTTP/1.1" 200 -
+2026-12-12 21:46:41,977 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:41] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:46:41,979 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:41] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:46:41,980 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:41] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:46:42,033 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:42] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:46:43,687 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:43] "GET /books/2281 HTTP/1.1" 200 -
+2026-12-12 21:46:43,746 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:43] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:46:43,748 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:43] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:46:43,749 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:43] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:46:43,808 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:43] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:46:50,996 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:50] "GET /profile?tab=reading HTTP/1.1" 200 -
+2026-12-12 21:46:51,073 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:51] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:46:51,082 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:51] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:46:51,082 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:51] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:46:51,125 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:51] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:46:51,173 INFO sentence_transformers.base.model: No device provided, using cpu
+2026-12-12 21:46:51,531 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 21:46:51,538 INFO sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+2026-12-12 21:46:54,020 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-12 21:46:54,234 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-12 21:46:56,205 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:56] "GET /profile?tab=reading HTTP/1.1" 200 -
+2026-12-12 21:46:56,272 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:56] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:46:56,277 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:56] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:46:56,279 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:56] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:46:56,320 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:56] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:46:56,389 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 21:46:57,256 INFO horoof.services.khater: khater: semantic mode (3176 books)
+2026-12-12 21:46:57,301 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:57] "GET /khater HTTP/1.1" 200 -
+2026-12-12 21:46:58,714 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:58] "GET /books/1507 HTTP/1.1" 200 -
+2026-12-12 21:46:58,755 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:58] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:46:58,766 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:58] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:46:58,767 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:58] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:46:58,830 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:46:58] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:47:06,094 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:06] "GET /books/1507 HTTP/1.1" 200 -
+2026-12-12 21:47:06,140 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:06] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:47:06,140 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:06] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:47:06,142 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:06] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:47:06,202 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:06] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:47:06,220 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:06] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:47:08,316 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:08] "GET /books/1507 HTTP/1.1" 200 -
+2026-12-12 21:47:08,361 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:08] "GET /static/css/app.css HTTP/1.1" 200 -
+2026-12-12 21:47:08,362 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:08] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-12-12 21:47:08,362 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:08] "GET /static/css/theme-brown.css HTTP/1.1" 200 -
+2026-12-12 21:47:08,853 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:08] "GET /static/img/favicon.svg?v=2 HTTP/1.1" 200 -
+2026-12-12 21:47:08,862 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:08] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:47:11,529 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:11] "GET /profile?tab=want HTTP/1.1" 200 -
+2026-12-12 21:47:11,579 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:11] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:47:11,580 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:11] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:47:11,584 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:11] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:47:11,631 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:11] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:47:13,168 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:13] "GET /books/1479 HTTP/1.1" 200 -
+2026-12-12 21:47:13,215 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:13] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:47:13,226 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:13] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:47:13,227 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:13] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:47:13,272 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:47:13] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:49:23,560 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:23] "GET /books/1479 HTTP/1.1" 200 -
+2026-12-12 21:49:23,618 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:23] "GET /static/css/app.css HTTP/1.1" 200 -
+2026-12-12 21:49:23,619 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:23] "GET /static/css/theme-brown.css HTTP/1.1" 200 -
+2026-12-12 21:49:23,625 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:23] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-12-12 21:49:24,250 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:24] "GET /static/img/favicon.svg?v=2 HTTP/1.1" 200 -
+2026-12-12 21:49:24,260 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:24] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:49:35,500 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:35] "GET /profile?tab=reading HTTP/1.1" 200 -
+2026-12-12 21:49:36,315 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:36] "GET /profile?tab=read HTTP/1.1" 200 -
+2026-12-12 21:49:37,943 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:37] "GET /khater HTTP/1.1" 200 -
+2026-12-12 21:49:37,945 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:37] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:49:37,996 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:37] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:49:37,997 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:37] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:49:38,009 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:38] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:49:38,055 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:38] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:49:41,538 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:41] "GET /khater?q=قصة+غموض+وجريمة+في+قرية+صغيرة HTTP/1.1" 200 -
+2026-12-12 21:49:41,589 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:41] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:49:41,600 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:41] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:49:41,602 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:41] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:49:41,696 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:41] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:49:49,166 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:49] "GET /books/1316 HTTP/1.1" 200 -
+2026-12-12 21:49:49,211 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:49] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:49:49,222 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:49] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:49:49,232 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:49] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:49:49,278 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:49] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:49:51,050 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:51] "GET / HTTP/1.1" 200 -
+2026-12-12 21:49:51,099 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:51] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:49:51,100 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:51] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:49:51,107 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:51] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:49:51,200 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:51] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:49:53,447 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:53] "GET /books/2894 HTTP/1.1" 200 -
+2026-12-12 21:49:53,502 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:53] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:49:53,512 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:53] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:49:53,527 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:53] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:49:53,578 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:53] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:49:56,203 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:56] "GET / HTTP/1.1" 200 -
+2026-12-12 21:49:56,254 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:56] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:49:56,256 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:56] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:49:56,258 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:56] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:49:56,297 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:56] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:49:58,487 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:58] "GET /books/2068 HTTP/1.1" 200 -
+2026-12-12 21:49:58,533 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:58] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:49:58,548 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:58] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:49:58,553 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:58] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:49:58,603 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:49:58] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:50:00,750 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:00] "GET / HTTP/1.1" 200 -
+2026-12-12 21:50:00,798 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:00] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:50:00,799 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:00] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:50:00,801 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:00] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:50:00,848 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:00] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:50:03,713 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:03] "GET /books/574 HTTP/1.1" 200 -
+2026-12-12 21:50:03,759 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:03] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:50:03,759 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:03] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:50:03,761 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:03] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:50:03,806 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:03] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:50:05,788 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:05] "GET / HTTP/1.1" 200 -
+2026-12-12 21:50:05,842 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:05] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:50:05,846 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:05] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:50:05,851 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:05] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:50:05,899 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:05] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:50:09,583 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:09] "GET /books/499 HTTP/1.1" 200 -
+2026-12-12 21:50:09,631 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:09] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:50:09,634 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:09] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:50:09,644 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:09] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:50:09,692 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:09] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:50:23,930 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:23] "GET /khater HTTP/1.1" 200 -
+2026-12-12 21:50:23,977 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:23] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:50:23,987 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:23] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:50:23,991 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:23] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:50:24,025 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:50:24] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:51:52,705 INFO sentence_transformers.base.model: No device provided, using cpu
+2026-12-12 21:51:53,018 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 21:51:53,024 INFO sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+2026-12-12 21:51:54,299 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-12 21:51:54,473 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-12 21:51:56,681 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 21:51:58,281 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:51:58] "GET /recommendations?goals=history&mine=0 HTTP/1.1" 200 -
+2026-12-12 21:51:58,351 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:51:58] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:51:58,352 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:51:58] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:51:58,354 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:51:58] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:52:11,734 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:11] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:52:11,753 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:11] "GET /books/2274 HTTP/1.1" 200 -
+2026-12-12 21:52:11,796 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:11] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:52:11,797 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:11] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:52:11,801 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:11] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:52:11,849 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:11] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:52:15,310 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:15] "GET /books/2274 HTTP/1.1" 200 -
+2026-12-12 21:52:15,360 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:15] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:52:15,364 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:15] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:52:15,368 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:15] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:52:15,420 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:15] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:52:17,842 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:17] "GET /books/2274 HTTP/1.1" 200 -
+2026-12-12 21:52:17,886 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:17] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:52:17,897 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:17] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:52:17,914 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:17] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:52:17,947 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:17] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:52:17,955 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:17] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:52:20,888 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:20] "GET /books/2517 HTTP/1.1" 200 -
+2026-12-12 21:52:20,938 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:20] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:52:20,938 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:20] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:52:20,941 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:20] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:52:20,986 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:20] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:52:27,371 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:27] "GET /books/2022 HTTP/1.1" 200 -
+2026-12-12 21:52:27,419 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:27] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:52:27,425 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:27] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:52:27,440 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:27] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:52:27,479 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:52:27] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:57:17,790 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-12 21:57:17,791 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-12 21:57:21,410 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:21] "GET / HTTP/1.1" 200 -
+2026-12-12 21:57:21,757 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:21] "GET /static/css/app.css HTTP/1.1" 200 -
+2026-12-12 21:57:21,763 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:21] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-12-12 21:57:21,766 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:21] "GET /static/css/theme-brown.css HTTP/1.1" 200 -
+2026-12-12 21:57:22,504 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:22] "GET /static/img/favicon.svg?v=2 HTTP/1.1" 200 -
+2026-12-12 21:57:28,419 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:28] "GET /books/110 HTTP/1.1" 200 -
+2026-12-12 21:57:28,436 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:28] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:57:28,444 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:28] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:57:28,448 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:28] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:57:36,247 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:36] "GET /books/540 HTTP/1.1" 200 -
+2026-12-12 21:57:36,281 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:36] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:57:36,315 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:36] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:57:36,318 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:36] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:57:42,286 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:42] "GET / HTTP/1.1" 200 -
+2026-12-12 21:57:42,344 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:42] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:57:42,357 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:42] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:57:42,364 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:42] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:57:42,783 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:42] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:57:44,425 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:44] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:57:44,437 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:44] "GET /books/2894 HTTP/1.1" 200 -
+2026-12-12 21:57:44,486 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:44] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:57:44,488 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:44] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:57:44,489 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:44] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:57:44,566 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:44] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:57:50,975 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:50] "GET /books/499 HTTP/1.1" 200 -
+2026-12-12 21:57:51,024 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:51] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:57:51,029 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:51] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:57:51,031 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:51] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:57:51,085 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:51] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:57:54,118 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:54] "GET /books/2576 HTTP/1.1" 200 -
+2026-12-12 21:57:54,164 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:54] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:57:54,166 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:54] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:57:54,179 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:54] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:57:54,224 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:57:54] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:58:15,073 INFO sentence_transformers.base.model: No device provided, using cpu
+2026-12-12 21:58:16,583 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 21:58:16,664 INFO sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+2026-12-12 21:58:18,405 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-12 21:58:18,591 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-12 21:58:21,011 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 "HTTP/1.1 200 OK"
+2026-12-12 21:58:21,390 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:58:21] "GET /recommendations?goals=motivation&mine=0 HTTP/1.1" 200 -
+2026-12-12 21:58:21,528 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:58:21] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:58:21,529 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:58:21] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:58:21,530 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:58:21] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:58:39,299 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:58:39] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 21:58:39,328 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:58:39] "GET /books/1967 HTTP/1.1" 200 -
+2026-12-12 21:58:39,390 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:58:39] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 21:58:39,392 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:58:39] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 21:58:39,406 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:58:39] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 21:58:39,496 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 21:58:39] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 22:00:25,910 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:25] "GET /books/1967 HTTP/1.1" 200 -
+2026-12-12 22:00:25,963 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:25] "GET /static/css/app.css HTTP/1.1" 200 -
+2026-12-12 22:00:25,965 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:25] "GET /static/css/theme-brown.css HTTP/1.1" 200 -
+2026-12-12 22:00:25,976 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:25] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-12-12 22:00:27,261 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:27] "GET /static/img/favicon.svg?v=2 HTTP/1.1" 200 -
+2026-12-12 22:00:35,482 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:35] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 22:00:35,507 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:35] "GET / HTTP/1.1" 200 -
+2026-12-12 22:00:35,565 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:35] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 22:00:35,568 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:35] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 22:00:35,569 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:35] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 22:00:35,665 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:35] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 22:00:39,646 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:39] "GET /books/101 HTTP/1.1" 200 -
+2026-12-12 22:00:39,686 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:39] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 22:00:39,698 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:39] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 22:00:39,699 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:39] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 22:00:39,748 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:39] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 22:00:42,078 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:42] "GET /books/350 HTTP/1.1" 200 -
+2026-12-12 22:00:42,129 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:42] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 22:00:42,132 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:42] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 22:00:42,150 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:42] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 22:00:42,184 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 22:00:42] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 23:55:07,705 INFO werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-12 23:55:07,709 INFO werkzeug: [33mPress CTRL+C to quit[0m
+2026-12-12 23:55:16,122 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:16] "GET /books/113 HTTP/1.1" 200 -
+2026-12-12 23:55:16,491 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:16] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 23:55:16,496 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:16] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 23:55:16,501 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:16] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 23:55:16,984 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:16] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 23:55:21,710 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:21] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 23:55:21,757 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:21] "GET / HTTP/1.1" 200 -
+2026-12-12 23:55:21,821 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:21] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 23:55:21,828 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:21] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 23:55:21,830 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:21] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 23:55:21,950 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:21] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 23:55:30,736 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:30] "GET /books/2278 HTTP/1.1" 200 -
+2026-12-12 23:55:30,794 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:30] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 23:55:30,794 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:30] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 23:55:30,797 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:30] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 23:55:30,861 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:30] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 23:55:37,010 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:37] "GET / HTTP/1.1" 200 -
+2026-12-12 23:55:37,064 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:37] "GET /static/css/app.css HTTP/1.1" 200 -
+2026-12-12 23:55:37,066 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:37] "GET /static/css/theme-brown.css HTTP/1.1" 200 -
+2026-12-12 23:55:37,075 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:37] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-12-12 23:55:38,028 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:38] "GET /static/img/favicon.svg?v=2 HTTP/1.1" 200 -
+2026-12-12 23:55:38,038 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:38] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 23:55:41,535 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:41] "GET /books/3032 HTTP/1.1" 200 -
+2026-12-12 23:55:41,597 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:41] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 23:55:41,599 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:41] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 23:55:41,615 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:41] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 23:55:41,680 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:55:41] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-12 23:56:28,831 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:56:28] "GET / HTTP/1.1" 200 -
+2026-12-12 23:56:28,884 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:56:28] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-12 23:56:28,887 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:56:28] "GET /static/css/app.css HTTP/1.1" 200 -
+2026-12-12 23:56:28,913 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:56:28] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 23:56:32,027 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:56:32] "GET / HTTP/1.1" 200 -
+2026-12-12 23:56:32,048 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:56:32] "GET /static/css/app.css HTTP/1.1" 200 -
+2026-12-12 23:56:32,058 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:56:32] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-12-12 23:56:32,066 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:56:32] "GET /static/css/theme-brown.css HTTP/1.1" 200 -
+2026-12-12 23:56:34,932 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:56:34] "GET /books/1937 HTTP/1.1" 200 -
+2026-12-12 23:56:34,959 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:56:34] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-12 23:56:34,968 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:56:34] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-12 23:56:34,981 INFO werkzeug: 127.0.0.1 - - [12/Dec/2026 23:56:34] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:04:26,183 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:26] "GET / HTTP/1.1" 200 -
+2026-12-14 19:04:26,218 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:26] "GET /static/css/app.css HTTP/1.1" 200 -
+2026-12-14 19:04:26,228 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:26] "GET /static/css/theme-brown.css HTTP/1.1" 200 -
+2026-12-14 19:04:26,233 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:26] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-12-14 19:04:30,324 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:30] "GET /khater HTTP/1.1" 200 -
+2026-12-14 19:04:30,350 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:30] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:04:30,357 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:30] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:04:30,362 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:30] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:04:32,736 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:32] "GET /login HTTP/1.1" 200 -
+2026-12-14 19:04:32,758 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:32] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:04:32,758 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:32] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:04:32,762 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:32] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:04:32,770 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:32] "GET /static/img/favicon.svg?v=2 HTTP/1.1" 200 -
+2026-12-14 19:04:34,173 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:34] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:04:34,559 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:34] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2026-12-14 19:04:34,585 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:34] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:04:34,585 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:34] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:04:34,585 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:34] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:04:37,270 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:37] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:04:37,637 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:37] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2026-12-14 19:04:37,665 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:37] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:04:37,667 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:37] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:04:37,677 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:04:37] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:05:00,410 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:05:00] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-12-14 19:05:00,458 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:05:00] "GET / HTTP/1.1" 200 -
+2026-12-14 19:05:00,487 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:05:00] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:05:00,490 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:05:00] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:05:00,496 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:05:00] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:05:00,535 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:05:00] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:05:05,015 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:05:05] "GET /admin/ HTTP/1.1" 200 -
+2026-12-14 19:05:05,040 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:05:05] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:05:05,042 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:05:05] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:05:05,047 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:05:05] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:05:08,312 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:05:08] "GET /admin/evaluation HTTP/1.1" 200 -
+2026-12-14 19:05:08,323 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:05:08] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:05:08,333 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:05:08] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:05:08,339 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:05:08] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:05:08,345 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:05:08] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:08:10,888 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:08:10] "GET / HTTP/1.1" 200 -
+2026-12-14 19:08:10,919 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:08:10] "GET /static/css/app.css HTTP/1.1" 200 -
+2026-12-14 19:08:10,921 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:08:10] "GET /static/css/theme-brown.css HTTP/1.1" 200 -
+2026-12-14 19:08:10,924 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:08:10] "GET /static/js/app.js HTTP/1.1" 200 -
+2026-12-14 19:08:10,967 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:08:10] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:11:58,287 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:11:58] "GET / HTTP/1.1" 200 -
+2026-12-14 19:11:58,326 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:11:58] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:11:58,326 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:11:58] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:11:58,333 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:11:58] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:12:15,099 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:15] "[32mPOST /logout HTTP/1.1[0m" 302 -
+2026-12-14 19:12:15,132 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:15] "GET / HTTP/1.1" 200 -
+2026-12-14 19:12:15,170 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:15] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:12:15,170 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:15] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:12:15,180 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:15] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:12:17,337 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:17] "[32mGET /admin/evaluation HTTP/1.1[0m" 302 -
+2026-12-14 19:12:17,347 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:17] "GET /login?next=/admin/evaluation HTTP/1.1" 200 -
+2026-12-14 19:12:17,376 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:17] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:12:17,381 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:17] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:12:17,389 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:17] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:12:17,418 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:17] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:12:19,070 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:19] "[32mGET /admin/ HTTP/1.1[0m" 302 -
+2026-12-14 19:12:19,086 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:19] "GET /login?next=/admin/ HTTP/1.1" 200 -
+2026-12-14 19:12:20,033 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:20] "GET /login?next=/admin/evaluation HTTP/1.1" 200 -
+2026-12-14 19:12:22,334 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:22] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:12:22,557 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:22] "[32mPOST /login?next=/admin/evaluation HTTP/1.1[0m" 302 -
+2026-12-14 19:12:22,576 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:22] "GET /admin/evaluation HTTP/1.1" 200 -
+2026-12-14 19:12:22,609 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:22] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:12:22,611 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:22] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:12:22,615 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:12:22] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:16:07,680 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:07] "GET /admin/evaluation HTTP/1.1" 200 -
+2026-12-14 19:16:07,702 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:07] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:16:07,708 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:07] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:16:07,711 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:07] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:16:07,738 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:07] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:16:09,577 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:09] "GET /admin/evaluation HTTP/1.1" 200 -
+2026-12-14 19:16:09,598 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:09] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:16:09,601 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:09] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:16:09,605 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:09] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:16:09,627 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:09] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:16:10,063 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:10] "GET /admin/evaluation HTTP/1.1" 200 -
+2026-12-14 19:16:10,085 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:10] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:16:10,090 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:10] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:16:10,091 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:10] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:16:10,118 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:10] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:16:10,281 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:10] "GET /admin/evaluation HTTP/1.1" 200 -
+2026-12-14 19:16:10,305 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:10] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:16:10,305 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:10] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:16:10,309 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:10] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:16:10,340 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:10] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:16:12,961 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:12] "GET /admin/users HTTP/1.1" 200 -
+2026-12-14 19:16:12,981 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:12] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:16:12,983 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:12] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:16:12,987 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:12] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:16:21,377 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:16:21] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:17:40,081 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:40] "GET / HTTP/1.1" 200 -
+2026-12-14 19:17:40,107 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:40] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:17:40,108 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:40] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:17:40,112 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:40] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:17:46,591 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:46] "GET /books/2171 HTTP/1.1" 200 -
+2026-12-14 19:17:46,618 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:46] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:17:46,621 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:46] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:17:46,633 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:46] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:17:49,672 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:49] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:17:50,812 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:50] "GET /books/3083 HTTP/1.1" 200 -
+2026-12-14 19:17:50,836 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:50] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:17:50,838 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:50] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:17:50,849 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:50] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:17:54,188 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:54] "GET /books/2171 HTTP/1.1" 200 -
+2026-12-14 19:17:54,204 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:54] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:17:54,213 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:54] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:17:54,218 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:54] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:17:58,216 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:58] "GET /books/3032 HTTP/1.1" 200 -
+2026-12-14 19:17:58,236 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:58] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:17:58,240 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:58] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:17:58,244 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:17:58] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:18:02,666 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:02] "GET /books/3032 HTTP/1.1" 200 -
+2026-12-14 19:18:02,681 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:02] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:02,690 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:02] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:18:02,698 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:02] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:05,491 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:05] "GET /books/3032 HTTP/1.1" 200 -
+2026-12-14 19:18:05,524 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:05] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:05,525 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:05] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:05,530 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:05] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:18:05,563 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:05] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:18:06,505 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:06] "GET /books/3032 HTTP/1.1" 200 -
+2026-12-14 19:18:06,534 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:06] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:06,536 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:06] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:06,546 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:06] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:18:06,575 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:06] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:18:06,738 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:06] "GET /books/3032 HTTP/1.1" 200 -
+2026-12-14 19:18:06,763 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:06] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:06,768 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:06] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:06,774 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:06] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:18:06,811 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:06] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:18:06,953 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:06] "GET /books/3032 HTTP/1.1" 200 -
+2026-12-14 19:18:06,985 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:06] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:06,985 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:06] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:06,991 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:06] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:18:07,020 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:07] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:18:09,953 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:09] "GET /books/2470 HTTP/1.1" 200 -
+2026-12-14 19:18:09,983 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:09] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:09,987 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:09] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:09,993 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:09] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:18:14,429 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:14] "GET /books/2470 HTTP/1.1" 200 -
+2026-12-14 19:18:14,447 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:14] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:14,450 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:14] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:14,455 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:14] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:18:14,482 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:14] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:18:15,063 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:15] "GET /books/2470 HTTP/1.1" 200 -
+2026-12-14 19:18:15,088 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:15] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:15,094 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:15] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:15,099 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:15] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:18:15,129 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:15] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:18:21,097 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:21] "GET /books/1937 HTTP/1.1" 200 -
+2026-12-14 19:18:21,117 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:21] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:21,119 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:21] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:21,123 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:21] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:18:23,936 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:23] "GET /books/2105 HTTP/1.1" 200 -
+2026-12-14 19:18:23,971 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:23] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:18:23,972 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:23] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:23,974 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:23] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:28,848 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:28] "GET /books/2105 HTTP/1.1" 200 -
+2026-12-14 19:18:28,866 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:28] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:28,874 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:28] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:28,878 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:28] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:18:28,912 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:28] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:18:29,698 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:29] "GET /books/2105 HTTP/1.1" 200 -
+2026-12-14 19:18:29,720 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:29] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:29,720 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:29] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:29,726 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:29] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:18:29,755 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:29] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:18:35,179 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:35] "GET /books/2264 HTTP/1.1" 200 -
+2026-12-14 19:18:35,203 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:35] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:35,206 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:35] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:35,209 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:35] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:18:41,704 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:41] "GET /books/2609 HTTP/1.1" 200 -
+2026-12-14 19:18:41,755 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:41] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:41,755 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:41] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:18:41,764 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:18:41] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:19:02,750 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:02] "GET /goals HTTP/1.1" 200 -
+2026-12-14 19:19:02,768 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:02] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:19:02,776 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:02] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:19:02,782 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:02] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:19:04,142 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:04] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:19:04,152 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:04] "GET /khater HTTP/1.1" 200 -
+2026-12-14 19:19:04,170 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:04] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:19:04,175 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:04] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:19:04,189 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:04] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:19:08,286 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:08] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:19:08,296 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:08] "GET /goals HTTP/1.1" 200 -
+2026-12-14 19:19:08,321 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:08] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:19:08,322 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:08] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:19:08,326 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:08] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:19:09,609 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:09] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:19:12,301 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:12] "[32mPOST /preferences HTTP/1.1[0m" 302 -
+2026-12-14 19:19:12,653 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:12] "GET /recommendations HTTP/1.1" 200 -
+2026-12-14 19:19:12,675 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:12] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:19:12,677 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:12] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:19:12,683 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:12] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:19:29,826 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:29] "GET /recommendations?mine=0&goals=motivation&goals=relax HTTP/1.1" 200 -
+2026-12-14 19:19:29,847 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:29] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:19:29,850 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:29] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:19:29,859 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:29] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:19:42,483 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:42] "GET /books/2039 HTTP/1.1" 200 -
+2026-12-14 19:19:42,509 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:42] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:19:42,511 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:42] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:19:42,519 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:42] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:19:45,675 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:45] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:19:50,799 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:50] "POST /api/favorite HTTP/1.1" 200 -
+2026-12-14 19:19:54,815 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:54] "POST /api/rate HTTP/1.1" 200 -
+2026-12-14 19:19:57,965 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:57] "GET /recommendations?mine=0&goals=motivation&goals=relax HTTP/1.1" 200 -
+2026-12-14 19:19:57,996 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:57] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:19:58,002 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:58] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:19:58,006 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:58] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:19:58,067 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:19:58] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:22:06,104 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:06] "GET /admin/ HTTP/1.1" 200 -
+2026-12-14 19:22:06,122 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:06] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:22:06,122 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:06] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:22:06,139 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:06] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:22:09,085 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:09] "GET /admin/feedback HTTP/1.1" 200 -
+2026-12-14 19:22:09,094 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:09] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:22:09,110 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:09] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:22:09,112 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:09] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:22:09,116 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:09] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:22:10,402 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:10] "GET /admin/evaluation HTTP/1.1" 200 -
+2026-12-14 19:22:10,424 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:10] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:22:10,424 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:10] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:22:10,439 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:10] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:22:12,648 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:12] "GET /admin/feedback HTTP/1.1" 200 -
+2026-12-14 19:22:12,666 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:12] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:22:12,673 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:12] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:22:12,679 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:12] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:22:12,683 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:12] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -

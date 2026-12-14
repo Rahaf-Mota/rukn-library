@@ -1,0 +1,1 @@
+sentence-transformers>=3.0   # optional: enables search by meaning on the «ابحث بما يجول بخاطرك» page (large download: torch + a ~470 MB model)

@@ -1,0 +1,6 @@
+{% extends 'base.html' %}{% from 'macros.html' import icon %}
+{% block title %}{{ title }}{% endblock %}
+{% block content %}
+<section class="empty center"><div class="empty-mark">{{ code|string|ar }}</div><h1>{{ title }}</h1><p class="muted">{{ text }}</p>
+<p><a class="btn" href="{{ url_for('pages.home') }}">{{ _('العودة إلى الرئيسية') }}</a></p></section>
+{% endblock %}

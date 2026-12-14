@@ -1,0 +1,25 @@
+{% extends 'base.html' %}{% from 'macros.html' import post_button %}
+{% block title %}{{ _('التقييم') }}{% endblock %}
+{% block content %}
+<h1>{{ _('تقييم النموذج') }}</h1>{% include 'admin/_nav.html' %}
+{% if not ev %}
+  <section class="empty"><h2>{{ _('لم يُشغَّل تقييم بعد') }}</h2><p class="muted">{{ _('لا نعرض أي أرقام قبل تشغيل التقييم فعليًا. التقييم يقسم تقييمات كل مستخدم إلى تدريب واختبار (٨٠/٢٠) دون تسرّب.') }}</p>
+  {{ post_button(url_for('admin.evaluation'), _('شغّل التقييم الآن'), 'btn gold') }}</section>
+{% else %}
+  {% if ev.warning %}<div class="flash info"><b>{{ _('تنبيه:') }}</b> {{ ev.warning }}</div>{% endif %}
+  <p class="muted">{{ _('المصدر: {source} · {at} · {users} مستخدمًا · {books} كتابًا · البذرة {seed}', source=ev.data_source, at=ev.created_at, users=ev.split.users_evaluated_ranking|string|ar, books=ev.split.books|string|ar, seed=ev.config.seed) }}</p>
+  {% for k, methods in ev.ranking.items() %}
+  <h2>{{ _('مقاييس الترتيب عند {k}', k=k) }}</h2>
+  <div class="table-wrap"><table><thead><tr><th>{{ _('الطريقة') }}</th><th>Precision</th><th>Recall</th><th>NDCG</th><th>MAP</th><th>Hit rate</th><th>Coverage</th><th>Diversity</th></tr></thead><tbody>
+    {% for m, v in methods.items() %}<tr><td dir="ltr">{{ m }}</td><td>{{ v.precision|num(3) }}</td><td>{{ v.recall|num(3) }}</td><td>{{ v.ndcg|num(3) }}</td><td>{{ v.map|num(3) }}</td><td>{{ v.hit_rate|num(3) }}</td><td>{{ v.coverage|num(3) }}</td><td>{{ v.diversity|num(3) }}</td></tr>{% endfor %}
+  </tbody></table></div>{% endfor %}
+  <h2>{{ _('توقّع التقييم') }}</h2>
+  <div class="table-wrap"><table><thead><tr><th>{{ _('الطريقة') }}</th><th>RMSE</th><th>MAE</th></tr></thead><tbody>
+    {% for m, v in ev.rating_prediction.items() %}<tr><td dir="ltr">{{ m }}</td><td>{{ v.rmse|num(3) }}</td><td>{{ v.mae|num(3) }}</td></tr>{% endfor %}</tbody></table></div>
+  <h2>{{ _('تصنيف «أعجبه / لم يعجبه»') }}</h2>
+  <div class="table-wrap"><table><thead><tr><th>{{ _('الطريقة') }}</th><th>Sensitivity</th><th>Specificity</th><th>F1</th><th>AUC</th></tr></thead><tbody>
+    {% for m, v in ev.like_classification.items() %}<tr><td dir="ltr">{{ m }}</td><td>{{ v.sensitivity|num(3) }}</td><td>{{ v.specificity|num(3) }}</td><td>{{ v.f1|num(3) }}</td><td>{{ v.auc|num(3) }}</td></tr>{% endfor %}</tbody></table></div>
+  <ul class="muted">{% for n in ev.notes %}<li>{{ n }}</li>{% endfor %}</ul>
+  {{ post_button(url_for('admin.evaluation'), _('أعد تشغيل التقييم'), 'btn ghost') }}
+{% endif %}
+{% endblock %}

@@ -1,0 +1,335 @@
+﻿tag_id,tag_name
+1,biography & autobiography
+2,سير وتراجم
+3,ar
+4,history
+5,تاريخ
+6,fiction
+7,رواية (تسمية عامة fiction)
+8,young adult fiction
+9,روايات وأدب عام
+10,science
+11,علوم وتعليم
+12,arabic fiction
+13,سياسة
+14,literary collections
+15,english poetry
+16,شعر
+17,political science
+18,art
+19,فنون وقصص مصورة
+20,antiques & collectibles
+21,نقد أدبي ولغة
+22,social science
+23,arab countries
+24,بلدان وشؤون إقليمية
+25,arabic literature
+26,young adult nonfiction
+27,أطفال وناشئة
+28,american literature
+29,دين وإسلاميات
+30,language arts & disciplines
+31,education
+32,business & economics
+33,أعمال ومال
+34,poetry
+35,literary criticism
+36,arabic poetry
+37,algerian literature (french)
+38,algeria
+39,comics & graphic novels
+40,religion
+41,arabic essays
+42,popular literature
+43,afghan war
+44,2001-
+45,africa
+46,north
+47,christianity and other religions
+48,arab-israeli conflict
+49,study aids
+50,antiquarian booksellers
+51,cooking
+52,رياضة وهوايات وطبخ
+53,law
+54,architecture
+55,domestic
+56,egypt
+57,islam
+58,juvenile nonfiction
+59,أدب اجتماعي وواقعي
+60,juvenile fiction
+61,libya
+62,philosophy
+63,فلسفة وفكر
+64,authors
+65,arab
+66,psychology
+67,علم نفس
+68,iraq
+69,reference
+70,physician services utilization
+71,صحة وأسرة وعلاقات
+72,رومانسي
+73,self-help
+74,تنمية ذاتية
+75,agriculture
+76,japanese
+77,drama
+78,vegetarians
+79,خيال علمي وفانتازيا
+80,gardening
+81,performing arts
+82,china
+83,foreign language study
+84,poets
+85,housewives
+86,al-aqsa intifada
+87,2000-
+88,marginality
+89,social
+90,in literature
+91,portuguese
+92,أدب ساخر
+93,astronomical geography
+94,ceuta (spain)
+95,travel
+96,سفر ورحلات
+97,place (philosophy) in literature
+98,arabic philology
+99,en
+100,democracy
+101,short stories
+102,arabic
+103,water resources development
+104,subject catalogs
+105,health & fitness
+106,alienation (social psychology) in literature
+107,arabic language
+108,india
+109,islamic empire
+110,islamic literature
+111,urdu
+112,anthropology
+113,daʻwah (islam)
+114,islamic education
+115,children's literature
+116,child psychology
+117,juvenile delinquency
+118,england
+119,es
+120,terrorism
+121,economic development
+122,economic indicators
+123,career development
+124,syria
+125,corruption
+126,morocco
+127,work
+128,women
+129,غير محدد
+130,body
+131,mind & spirit
+132,computers
+133,islamic ethics
+134,islamic philosophy
+135,crime
+136,بوليسي وغموض
+137,islam and politics
+138,islamic modernism
+139,civilization
+140,turkish poetry
+141,african
+142,music
+143,european
+144,résumés (employment)
+145,arabic prose literature
+146,arabs
+147,medical
+148,hanafites
+149,hadith
+150,actions and defenses
+151,islamic law
+152,arab logic
+153,economics
+154,banks and banking
+155,soul
+156,central planning
+157,bedouins
+158,police
+159,television and politics
+160,abh©æa (saudi arabia)
+161,environmental education
+162,hashimites
+163,motion picture producers and directors
+164,school management and organization
+165,entrepreneurship
+166,military government
+167,lebanon
+168,communism
+169,france
+170,qurʼan
+171,technology & engineering
+172,mathematics
+173,folklore
+174,botany
+175,materia medica
+176,family & relationships
+177,handicraft
+178,faith (islam)
+179,islamic religious education of children
+180,motion pictures
+181,koran
+182,true crime
+183,criminal intent (islamic law)
+184,crimes of passion
+185,criminal justice
+186,administration of (islamic law)
+187,crime (islamic law)
+188,journalism
+189,apūllū
+190,couples
+191,romance fiction
+192,man-woman relationships
+193,love stories
+194,fr
+195,arabic drama
+196,fantasy fiction
+197,american
+198,de
+199,andalusia (spain)
+200,hejaz (saudi arabia)
+201,arabian peninsula
+202,islam in literature
+203,rainbows
+204,رعب وتشويق
+205,american fiction
+206,muslim women
+207,narration (rhetoric)
+208,jaffa (tel aviv
+209,israel)
+210,arabic imprints
+211,composers
+212,boston
+213,rotifera
+214,encyclopedias and dictionaries
+215,french
+216,medicine
+217,it
+218,enlightenment
+219,eastern
+220,pt
+221,printing
+222,tr
+223,ru
+224,bioclimatology
+225,ja
+226,zh
+227,chinese fiction
+228,ko
+229,korean fiction
+230,korean literature
+231,korea (south)
+232,chinese
+233,chinese drama
+234,booksellers and bookselling
+235,chinese literature
+236,geography
+237,chinese language
+238,language study
+239,philosophers
+240,ethnology
+241,ethics
+242,aesthetics
+243,human body (philosophy)
+244,بوارو
+245,أعمال هرقل
+246,تحقيق
+247,جريمة
+248,غموض
+249,أدب بوليسي وغموض
+250,كوميدي
+251,ساخر
+252,مغامرة
+253,اجتماعي
+254,قصص واقعية
+255,أدب اجتماعي وقصص واقعية
+256,فلسفي
+257,فكري
+258,فانتازيا
+259,روايات وقصص وأدب عام
+260,شيرلوك هولمز
+261,أكشن
+262,نفسي
+263,إنساني
+264,أطفال
+265,باركر باين
+266,مسرحي
+267,علاقات
+268,علم النفس والعلاقات
+269,إثارة
+270,ديني
+271,إسلامي
+272,الآنسة ماربل
+273,ديستوبيا
+274,سياسي
+275,خيال علمي
+276,تشويق
+277,تاريخي
+278,سير
+279,سير وتاريخ ثقافي
+280,رعب
+281,تأملات
+282,فكر وتأملات وأدب
+283,تنمية ذاتية وتطوير مهارات
+284,رمزي
+285,جاسوسية
+286,عاطفي
+287,سياسة وفكر سياسي
+288,روحاني
+289,مأساوي
+290,أساطير
+291,أدب ونقد
+292,أدب ونقد ولغة
+293,غرائبي
+294,صراع مع الطبيعة
+295,عائلي
+296,أدب
+297,خوارق
+298,ظواهر غريبة
+299,غرائب وظواهر غير مفسرة
+300,غرائب وخوارق
+301,قصص قصيرة
+302,رحلات
+303,تاريخ وسير
+304,مسرح
+305,مسرح وأدب شعري
+306,حرب
+307,شعري
+308,واقعي
+309,أدب رحلات
+310,اقتصاد
+311,مال
+312,اقتصاد وثقافة مالية
+313,واقعية سحرية
+314,erotica
+315,أدب للكبار (إيروتيكا)
+316,nonfiction
+317,معرفة عامة (غير روائي)
+318,business & personal finance
+319,sci-fi & fantasy
+320,non-fiction
+321,biographies & memoirs
+322,self-development
+323,romance
+324,classics
+325,religion & spirituality
+326,mysteries & thrillers
+327,biography
+328,crime & thrillers
+329,kids & young adults
+330,sports & outdoors
+331,travel & adventure
+332,science & nature
+333,comedy
+334,languages

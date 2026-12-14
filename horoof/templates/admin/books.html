@@ -1,0 +1,19 @@
+{% extends 'base.html' %}{% from 'macros.html' import pager, post_button %}
+{% block title %}{{ _('إدارة الكتب') }}{% endblock %}
+{% block content %}
+<h1>{{ _('إدارة الكتب') }}</h1>{% include 'admin/_nav.html' %}
+<div class="toolbar">
+  <form class="search" method="get"><input type="search" name="q" value="{{ q }}" placeholder="{{ _('بحث في الكتب') }}" dir="auto" aria-label="{{ _('بحث') }}"><button class="btn small">{{ _('بحث') }}</button></form>
+  <a class="btn gold" href="{{ url_for('admin.book_edit') }}">{{ _('إضافة كتاب') }}</a>
+</div>
+<p class="muted">{{ _('{n} كتاب', n=res.total|string|ar) }}</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>#</th><th>{{ _('العنوان') }}</th><th>{{ _('المؤلف') }}</th><th>{{ _('التقييم') }}</th><th></th></tr></thead>
+  <tbody>{% for b in res.cards %}<tr>
+    <td>{{ b.id|string|ar }}</td><td><a href="{{ url_for('pages.book', book_id=b.id) }}">{{ b.title }}</a></td><td>{{ b.authors }}</td>
+    <td>{{ b.average_rating|num(2) }}</td>
+    <td class="row-actions"><a class="btn ghost small" href="{{ url_for('admin.book_edit', book_id=b.id) }}">{{ _('تعديل') }}</a>
+      {{ post_button(url_for('admin.book_delete', book_id=b.id), _('حذف'), 'btn danger small', confirm=_('حذف هذا الكتاب نهائيًا؟')) }}</td></tr>
+  {% else %}<tr><td colspan="5" class="muted">{{ _('لا توجد كتب.') }}</td></tr>{% endfor %}</tbody></table></div>
+{{ pager(res.page, res.pages, 'admin.books') }}
+{% endblock %}

@@ -1,0 +1,91 @@
+{% from 'macros.html' import icon %}
+<!doctype html>
+<html lang="{{ lang }}" dir="{{ text_dir }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="csrf-token" content="{{ csrf_token() }}">
+  <meta name="theme-color" content="#12203A">
+  <title>{% block title %}{{ _('رُكن') }}{% endblock %} | {{ _('رُكن') }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Cairo:wght@500;700&family=Mirza:wght@700&display=swap">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/theme-brown.css') }}">
+  <link rel="icon" href="{{ url_for('static', filename='img/favicon.svg') }}?v=2" type="image/svg+xml">
+</head>
+<body data-i18n='{{ js_messages|tojson }}' data-auth="{{ '1' if current_user else '0' }}" data-login-url="{{ url_for('auth.login') }}">
+<a class="skip" href="#main">{{ _('تخطَّ إلى المحتوى') }}</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="{{ url_for('pages.home') }}" aria-label="{{ _('رُكن - الصفحة الرئيسية') }}"><span class="brand-name">رُكن</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" data-nav-toggle>{{ _('القائمة') }}</button>
+    <nav id="nav" class="nav" aria-label="{{ _('القائمة الرئيسية') }}">
+      <a href="{{ url_for('pages.home') }}" {% if request.endpoint == 'pages.home' %}aria-current="page"{% endif %}>{{ _('الرئيسية') }}</a>
+      <a href="{{ url_for('pages.goals') }}" {% if request.endpoint in ('pages.goals','pages.recommendations') %}aria-current="page"{% endif %}>{{ _('اختر هدفك') }}</a>
+      <a href="{{ url_for('khater.index') }}" {% if request.endpoint == 'khater.index' %}aria-current="page"{% endif %}>{{ _('ابحث بما يجول بخاطرك') }}</a>
+      {% if current_user %}
+        <a href="{{ url_for('pages.profile') }}" {% if request.endpoint == 'pages.profile' %}aria-current="page"{% endif %}>{{ _('ملفي') }}</a>
+        {% if current_user['is_admin'] %}<a href="{{ url_for('admin.dashboard') }}">{{ _('الإدارة') }}</a>{% endif %}
+      {% endif %}
+    </nav>
+    <div class="bar-end">
+      <form method="post" action="{{ url_for('language.switch') }}" class="inline lang-switch">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <input type="hidden" name="next" value="{{ request.full_path.rstrip('?') if request.method == 'GET' else '' }}">
+        <button class="btn ghost light small" type="submit" name="lang" value="{{ other_lang }}" lang="{{ other_lang }}" title="{{ _('تغيير اللغة') }}">{{ other_lang_name }}</button>
+      </form>
+      <button class="btn-icon sound" type="button" data-sound-toggle aria-pressed="true" title="{{ _('تشغيل/كتم الأصوات') }}">{{ icon('sound', 18) }}<span class="sr">{{ _('الأصوات') }}</span></button>
+      {% if current_user %}
+        <a class="avatar {{ current_user['avatar_color']|avatar_class }}" href="{{ url_for('pages.profile') }}" title="{{ current_user['display_name'] }}">{{ current_user['display_name']|initial }}</a>
+        <form method="post" action="{{ url_for('auth.logout') }}" class="inline"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn ghost light small" type="submit">{{ _('خروج') }}</button></form>
+      {% else %}
+        <a class="btn ghost light small" href="{{ url_for('auth.login') }}">{{ _('دخول') }}</a>
+        <a class="btn gold small" href="{{ url_for('auth.register') }}">{{ _('حساب جديد') }}</a>
+      {% endif %}
+    </div>
+  </div>
+</header>
+{% with msgs = get_flashed_messages(with_categories=true) %}
+{% if msgs %}<div class="wrap flashes" role="status">{% for cat, m in msgs %}<div class="flash {{ cat }}">{{ m }}</div>{% endfor %}</div>{% endif %}
+{% endwith %}
+<main id="main" class="wrap">{% block content %}{% endblock %}</main>
+<footer class="site-footer"><div class="wrap">
+  <p><b class="rokn">{{ _('رُكن') }}</b> {{ _('— مشروع تخرج: نظام توصية كتب مخصّص (TF-IDF + SVD + K-means + دمج هجين). الأهداف القرائية اختيار طوعي للمستخدم ولا تُقدّم أي ادعاء طبي أو نفسي.') }}</p>
+  <p class="muted">{% if data_label %}{{ _('مصدر البيانات الحالي: {label}', label=data_label) }}{% endif %}</p>
+  <p><button type="button" class="linkbtn" data-open-site-rating aria-haspopup="dialog">{{ icon('star', 14) }} {{ _('قيّم تجربتك في <span class=rokn>رُكن</span>')|safe }}</button></p>
+</div></footer>
+{% if current_user %}
+<dialog id="rate-dialog" class="dlg" aria-labelledby="rd-title" aria-describedby="rd-book">
+  <h2 id="rd-title">{{ _('أنهيت الكتاب! كيف وجدته؟') }}</h2>
+  <p id="rd-book" class="dlg-book" dir="auto"></p>
+  <div class="rate rate-lg" id="rd-stars" role="radiogroup" aria-label="{{ _('تقييم الكتاب من ١ إلى ٥') }}">
+    {% for n in range(1, 6) %}<button type="button" class="star" role="radio" aria-checked="false" data-dlg-star="{{ n }}" aria-label="{{ _('{n} من ٥', n=n|ar) }}">★</button>{% endfor %}
+  </div>
+  <p id="rd-hint" class="muted center" aria-live="polite">{{ _('اختر عدد النجوم، أو اضغط «لاحقًا» وقيّمه في أي وقت.') }}</p>
+  <p id="rd-status" class="dlg-status" role="alert" hidden></p>
+  <div class="dlg-actions">
+    <button type="button" class="btn gold" id="rd-save" disabled>{{ _('حفظ التقييم') }}</button>
+    <button type="button" class="btn ghost" id="rd-later">{{ _('لاحقًا') }}</button>
+  </div>
+</dialog>
+{% endif %}
+<dialog id="site-dialog" class="dlg" aria-labelledby="sd-title">
+  <h2 id="sd-title">{{ _('ما رأيك في <span class=rokn>رُكن</span>؟')|safe }}</h2>
+  <p class="muted">{{ _('تقييمك لتجربتك مع الموقع نفسه، وهو منفصل تمامًا عن تقييمات الكتب ولا يؤثر في التوصيات.') }}</p>
+  <div class="rate rate-lg" id="sd-stars" role="radiogroup" aria-label="{{ _('رضاك عن الموقع من ١ إلى ٥') }}">
+    {% for n in range(1, 6) %}<button type="button" class="star" role="radio" aria-checked="false" data-site-star="{{ n }}" aria-label="{{ _('{n} من ٥', n=n|ar) }}">★</button>{% endfor %}
+  </div>
+  <p id="sd-label" class="center sd-label" aria-live="polite">{{ _('اختر تقييمًا') }}</p>
+  <div class="field"><label for="sd-comment">{{ _('ملاحظة (اختيارية)') }}</label>
+    <textarea id="sd-comment" rows="3" maxlength="500" dir="auto" placeholder="{{ _('ما الذي أعجبك أو يمكن تحسينه؟') }}"></textarea></div>
+  <p id="sd-status" class="dlg-status" role="alert" hidden></p>
+  <div class="dlg-actions">
+    <button type="button" class="btn gold" id="sd-save" disabled>{{ _('إرسال التقييم') }}</button>
+    <button type="button" class="btn ghost" id="sd-close">{{ _('إغلاق') }}</button>
+  </div>
+</dialog>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+</body></html>

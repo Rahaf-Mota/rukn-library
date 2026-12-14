@@ -1,0 +1,14 @@
+# Runtime dependencies (versions tested during development are noted; newer ones should work)
+Flask>=3.0            # tested with 3.1.3
+Werkzeug>=3.0         # password hashing + sessions (installed with Flask)
+numpy>=1.26           # tested with 2.5.3
+pandas>=2.1           # tested with 3.0.5
+scipy>=1.11           # tested with 1.18.1
+scikit-learn>=1.3     # tested with 1.9.1 (also provides joblib)
+requests>=2.31        # cover verification (manage.py verify-covers); tested with 2.34.2
+Pillow>=10.0          # cover image validation; tested with 12.3.0
+gunicorn>=22.0        # production server (docs/DEPLOYMENT.md); one worker only, several threads
+
+# Optional: run the test-suite with pytest. The tests are plain `unittest`,
+# so `python -m unittest discover -s tests` works with no extra install.
+# pytest>=8

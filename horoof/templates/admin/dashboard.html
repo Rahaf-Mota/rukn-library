@@ -1,0 +1,54 @@
+{% extends 'base.html' %}{% from 'macros.html' import post_button %}
+{% block title %}{{ _('لوحة الإدارة') }}{% endblock %}
+{% block content %}
+<h1>{{ _('لوحة الإدارة') }}</h1>{% include 'admin/_nav.html' %}
+<section class="stat-row">
+  <div class="stat"><b>{{ counts.books|string|ar }}</b><span>{{ _('كتاب') }}</span></div>
+  <div class="stat"><b>{{ counts.users|string|ar }}</b><span>{{ _('مستخدم') }}</span></div>
+  <div class="stat"><b>{{ counts.ratings|string|ar }}</b><span>{{ _('تقييمات المستخدمين') }}</span></div>
+  <div class="stat"><b>{{ counts.dataset_ratings|string|ar }}</b><span>{{ _('تقييمات مجموعة البيانات') }}</span></div>
+  <div class="stat"><b>{{ counts.favorites|string|ar }}</b><span>{{ _('مفضلة') }}</span></div>
+  <div class="stat"><b>{{ counts.reads|string|ar }}</b><span>{{ _('قراءات مكتملة') }}</span></div>
+</section>
+<section class="card" aria-labelledby="dm-h"><h2 id="dm-h">{{ _('وضع البيانات (تشخيص للمشرف)') }}</h2>
+  {% if diag.problem %}<p class="flash error" role="alert">{{ _('الموقع لا يعرض الكتب للزوار الآن:') }} <bdi dir="ltr">{{ diag.problem }}</bdi></p>
+  {% else %}<p class="flash success">{{ _('القاعدة متسقة مع الوضع المضبوط.') }}</p>{% endif %}
+  <ul class="plain">
+    <li>{{ _('الوضع المضبوط:') }} <b dir="ltr">{{ diag.mode }}</b> <small class="muted">{{ _('(auto = يعرض ما في القاعدة، real = بيانات حقيقية فقط، demo = بيانات تجريبية فقط)') }}</small></li>
+    <li>{{ _('نوع بيانات القاعدة:') }} <b dir="ltr">{{ diag.kind or 'unknown' }}</b> — {{ diag.label or _('غير معروف') }}</li>
+    <li>{{ _('الكتب حسب المصدر:') }} {% for k, n in diag.books_by_source.items() %}<bdi dir="ltr">{{ k }}</bdi>: {{ n|string|ar }}{% if not loop.last %}، {% endif %}{% else %}{{ _('لا توجد كتب') }}{% endfor %}</li>
+    <li>{{ _('ملف القاعدة:') }} <bdi dir="ltr">{{ diag.database_file }}</bdi> {{ _('· مجلد النموذج:') }} <bdi dir="ltr">{{ diag.artifact_folder }}</bdi></li>
+    <li>{{ _('مصدر النموذج المحمَّل:') }} {{ diag.model_source or _('لم يُحمَّل بعد') }}
+      {% if diag.model_matches_database is false %}<span class="chip small" role="alert">{{ _('لا يطابق القاعدة — سيُعاد بناؤه') }}</span>{% endif %}</li>
+    <li>{{ _('كتب لها ISBN-10 صالح:') }} {{ diag.isbn10|string|ar }}</li>
+    <li>{{ _('الأغلفة (فحص من الخادم): كتب لها مصدر مطابق بالمعرّف') }} <b>{{ cover_stats.with_candidate|string|ar }}</b> {{ _('· جُلبت وصُحِّحت صورتها وحُفظت') }} <b>{{ cover_stats.ok|string|ar }}</b> {{ _('· لا غلاف لها في المصادر') }} <b>{{ cover_stats.missing|string|ar }}</b> {{ _('· تعذّر الوصول للمصدر (يُعاد لاحقًا)') }} <b>{{ cover_stats.error|string|ar }}</b> {{ _('· لم تُفحص بعد') }} <b>{{ cover_stats.unchecked|string|ar }}</b>
+      {% if cover_stats.last_checked %}{{ _('· آخر فحص') }} <bdi dir="ltr">{{ cover_stats.last_checked|int|ts }}</bdi>{% endif %}
+      <small class="muted">{{ _('«مطابقة بالمعرّف» تعني أن الصورة جاءت من معرّف الكتاب في مجموعة البيانات (رقم Goodreads أو ISBN) وهي صورة صالحة، ولا تعني تأكيد أنها الطبعة نفسها بالضبط. الأعداد صفر قبل تشغيل الفحص.') }}</small></li>
+  </ul>
+</section>
+<div class="two-col">
+  <section class="card"><h2>{{ _('مصدر البيانات') }}</h2>
+    <p><b>{{ data_label or _('غير معروف') }}</b></p>
+    {% if data_kind == 'sample' %}<p class="flash info">{{ _('بيانات تجريبية بتقييمات اصطناعية — ليست Goodreads الحقيقية.') }}</p>{% endif %}
+    {% if ingest %}<ul class="plain"><li>{{ _('كتب مستوردة:') }} {{ ingest.books|string|ar }}</li><li>{{ _('تقييمات مستوردة:') }} {{ ingest.dataset_ratings|string|ar }}</li><li>{{ _('علاقات كتاب-هدف:') }} {{ ingest.goal_mappings|string|ar }}</li></ul>{% endif %}
+  </section>
+  <section class="card"><h2>{{ _('نموذج التوصية') }}</h2>
+    {% if stale %}<p class="flash info">{{ _('البيانات تغيّرت؛ سيُعاد بناء النموذج عند أول طلب أو الآن.') }}</p>{% endif %}
+    {% if pending_ratings %}<p class="flash info">{{ _('{n} تغيير في تقييمات الكتب منذ آخر بناء؛ تُحتسب في تدريب التصفية التعاونية عند إعادة البناء (التوصيات الشخصية تتأثر بتقييمات المستخدم فورًا).', n=pending_ratings|string|ar) }}</p>{% endif %}
+    {% if model_info %}<ul class="plain">
+      <li>{{ _('بُني في:') }} <bdi dir="ltr">{{ model_info.built_at }}</bdi></li><li>{{ _('التقييمات المستخدمة:') }} {{ model_info.n_training_ratings|string|ar }}</li>
+      <li>{{ _('التصفية التعاونية:') }} {{ _('مفعّلة') if model_info.collab_enabled else _('غير مفعّلة') }}</li><li>{{ _('عدد مجموعات K-means:') }} {{ (model_info.n_clusters or 0)|string|ar }}</li></ul>
+    {% else %}<p class="muted">{{ _('لم يُحمَّل النموذج في هذه العملية بعد.') }}</p>{% endif %}
+    {{ post_button(url_for('admin.model_rebuild'), _('أعد بناء النموذج الآن'), 'btn gold') }}
+  </section>
+</div>
+<div class="two-col">
+  <section class="card"><h2>{{ _('الكتب المرتبطة بكل هدف') }}</h2><ul class="plain">{% for r in goal_counts %}<li>{{ r.name }}: <b>{{ r.n|string|ar }}</b></li>{% endfor %}</ul></section>
+  <section class="card"><h2>{{ _('الأكثر تقييمًا من المستخدمين') }}</h2>
+    {% if top_rated %}<ul class="plain">{% for r in top_rated %}<li><a href="{{ url_for('pages.book', book_id=r.id) }}">{{ r.title }}</a> — {{ r.n|string|ar }} ({{ r.a|num(1) }})</li>{% endfor %}</ul>
+    {% else %}<p class="muted">{{ _('لا توجد تقييمات من المستخدمين بعد.') }}</p>{% endif %}</section>
+</div>
+{% if evaluation %}<section class="card"><h2>{{ _('آخر تقييم') }}</h2><p class="muted">{{ evaluation.created_at }} — <a href="{{ url_for('admin.evaluation') }}">{{ _('التفاصيل') }}</a></p>
+  {% if evaluation.warning %}<p class="flash info">{{ evaluation.warning }}</p>{% endif %}</section>
+{% else %}<section class="card"><h2>{{ _('التقييم') }}</h2><p class="muted">{{ _('لم يُشغَّل تقييم بعد. لن تُعرض أي أرقام قبل تشغيله فعليًا.') }}</p></section>{% endif %}
+{% endblock %}

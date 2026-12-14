@@ -1,0 +1,57 @@
+﻿{% extends 'base.html' %}{% from 'macros.html' import icon, book_card, cover, actions %}
+{% block title %}{{ book.title }}{% endblock %}
+{% block content %}
+<article class="detail">
+  <div class="detail-cover">{{ cover(book, 'xl') }}
+    <p class="cover-note muted" data-cover-note{% if book.cover_url or book.cover_kind == 'generated' %} hidden{% endif %}>{{ _('الغلاف غير متاح') }}</p>
+    {% if book.cover_source_url %}<p class="cover-note muted small">{{ _('مصدر الغلاف:') }} <a href="{{ book.cover_source_url }}" rel="noopener nofollow" target="_blank">Open Library</a> — {{ _('رُبط الغلاف بالكتاب عبر ISBN وتطابق بيانات الطبعة؛ لم تُفحص الصورة نفسها.') }}</p>{% endif %}
+    {% if book.cover_basis %}<p class="cover-note muted small">{{ _('مصدر الغلاف:') }} {{ _('Goodreads (حسب معرّف الكتاب في مجموعة البيانات)') if book.cover_source == 'goodreads' else _('Open Library (مطابقة {kind})', kind=('ISBN-13' if book.cover_basis == 'isbn13' else 'ISBN-10')) }}</p>{% endif %}</div>
+  <div class="detail-body">
+    <h1>{{ book.title }}</h1>
+    <p class="lead">{{ book.authors or _('مؤلف غير معروف') }}{% if book.year %} · {{ book.year|string|ar }}{% endif %}</p>
+    <p class="meta">
+      {% if book.average_rating %}<span class="rating-avg">★ {{ book.average_rating|num(2) }}</span>{% if book.ratings_count %}<span class="muted">{{ _('من {n} تقييمًا في مجموعة البيانات', n=book.ratings_count|string|ar)|safe }}</span>{% endif %}{% endif %}
+      {% if book.horoof_ratings %}<span class="muted">{{ _('· في <span class=rokn>ركن</span>: {avg} ({n})', avg=book.horoof_avg|num(1), n=book.horoof_ratings|string|ar)|safe }}</span>{% endif %}
+    </p>
+    <p class="meta">{% if book.format_label %}<span class="chip gold">{{ _('نوع الكتاب: {fmt}', fmt=book.format_label) }}</span>{% endif %}
+      {% for g in book.genres %}<a class="chip" href="{{ url_for('khater.index', category=g.name) }}">{{ g.name }}</a>{% endfor %}</p>
+    {% if book.description %}<p class="desc" dir="auto">{{ book.description }}</p>
+    {% else %}<p class="muted">{{ _('لا يوجد وصف لهذا الكتاب في البيانات.') }}</p>{% endif %}
+
+    <dl class="facts-list" aria-label="{{ _('بيانات الكتاب') }}">
+      <div><dt>{{ _('نوع الكتاب') }}</dt><dd>{{ book.format_label or _('غير محدد') }}</dd></div>
+      <div><dt>{{ _('رقم الكتاب في <span class=rokn>ركن</span>')|safe }}</dt><dd dir="ltr">{{ book.id }}</dd></div>
+      <div><dt>{{ _('معرّف Goodreads') }}</dt><dd dir="ltr">{{ book.goodreads_book_id if book.goodreads_book_id is not none else _('غير متوفر') }}</dd></div>
+      <div><dt>ISBN-10</dt><dd dir="ltr">{{ book.isbn or _('غير متوفر') }}</dd></div>
+      {% if book.isbn13 %}<div><dt>ISBN-13</dt><dd dir="ltr">{{ book.isbn13 }}</dd></div>{% endif %}
+      <div><dt>{{ _('سنة النشر الأصلية') }}</dt><dd>{{ book.year|string|ar if book.year else _('غير متوفرة') }}</dd></div>
+      <div><dt>{{ _('رمز اللغة') }}</dt><dd dir="ltr">{{ book.language_code or _('غير متوفر') }}</dd></div>
+    </dl>
+
+    {% if book.link %}
+    <p><a class="btn small" href="{{ book.link }}" target="_blank" rel="noopener noreferrer">{{ _('الانتقال إلى رابط الكتاب الخارجي ↗') }}</a></p>
+    {% endif %}
+
+    {% if book.goodreads_url %}<p><a class="btn ghost small" href="{{ book.goodreads_url }}" target="_blank" rel="noopener noreferrer nofollow">{{ _('عرض الكتاب على Goodreads ↗') }}</a>
+      <small class="muted">{{ _('الرابط مبني على معرّف Goodreads الموجود في مجموعة البيانات ولم يُفحص اتصاله.') }}</small></p>{% endif %}
+
+    <div class="panel">
+      <h3>{{ _('تفاعلك مع الكتاب') }}</h3>
+      {{ actions(book, 'toggle') }}
+      <div class="status-row" data-book="{{ book.id }}">
+        {% for key, label in (('want',_('أريد قراءته')),('reading',_('أقرأه الآن')),('read',_('قرأته'))) %}
+        <button type="button" class="btn ghost small{% if book.status == key %} on{% endif %}" data-status="{{ key }}" aria-pressed="{{ 'true' if book.status == key else 'false' }}">{{ label }}</button>
+        {% endfor %}
+      </div>
+      {% if not current_user %}<p class="muted">{{ _('سجّل دخولك لتقييم الكتب وحفظها.') }}</p>{% endif %}
+    </div>
+
+    {% if book.goals %}<div class="panel"><h3>{{ _('أهداف القراءة المناسبة') }}</h3>
+      <ul class="goal-list">{% for g in book.goals %}
+        <li><b>{{ g.name }}</b> <progress max="100" value="{{ (g.score*100)|round|int }}"></progress>
+          <small class="muted">{% if g.source == 'manual' %}{{ _('حدّده المشرف') }}{% elif g.evidence %}{{ _('بناءً على: {items}', items=g.evidence[:4]|join(_('، '))) }}{% endif %}</small></li>{% endfor %}</ul></div>{% endif %}
+    {% if book.tags %}<p class="tags">{% for t in book.tags %}<span class="chip small outline">{{ t|replace('-', ' ') }}</span>{% endfor %}</p>{% endif %}
+  </div>
+</article>
+{% if related %}<section><h2>{{ _('كتب مشابهة') }}</h2><div class="grid">{% for b in related %}{{ book_card(b, hide='remove') }}{% endfor %}</div></section>{% endif %}
+{% endblock %}

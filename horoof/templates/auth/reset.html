@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block title %}{{ _('كلمة مرور جديدة') }}{% endblock %}
+{% block content %}
+<section class="auth card">
+  <h1>{{ _('كلمة مرور جديدة') }}</h1>
+  {% if not valid %}
+  <div class="flash error" role="alert">{{ error }}</div>
+  <p class="center"><a class="btn gold" href="{{ url_for('auth.forgot') }}">{{ _('اطلب رابطًا جديدًا') }}</a></p>
+  {% else %}
+  <form method="post" novalidate>
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <div class="field{% if errors.get('password') %} has-error{% endif %}"><label for="f-password">{{ _('كلمة المرور الجديدة') }}</label>
+      <input id="f-password" name="password" type="password" required autocomplete="new-password" dir="ltr" autofocus>
+      {% if errors.get('password') %}<p class="error-text">{{ errors.password }}</p>{% endif %}</div>
+    <div class="field{% if errors.get('password2') %} has-error{% endif %}"><label for="f-password2">{{ _('تأكيد كلمة المرور') }}</label>
+      <input id="f-password2" name="password2" type="password" required autocomplete="new-password" dir="ltr">
+      {% if errors.get('password2') %}<p class="error-text">{{ errors.password2 }}</p>{% endif %}</div>
+    <button class="btn gold big block" type="submit">{{ _('حفظ كلمة المرور') }}</button>
+  </form>
+  {% endif %}
+</section>
+{% endblock %}

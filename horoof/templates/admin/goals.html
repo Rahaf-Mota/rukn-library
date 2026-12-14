@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block title %}{{ _('إدارة الأهداف') }}{% endblock %}
+{% block content %}
+<h1>{{ _('الأهداف وكلماتها') }}</h1>{% include 'admin/_nav.html' %}
+<p class="muted">{{ _('الكلمات المفتاحية والوسوم الدالّة تحدد ربط الكتب بكل هدف تلقائيًا. بعد الحفظ يُعاد حساب الربط التلقائي (الربط اليدوي لا يتغير).') }}</p>
+{% for g in goals %}
+<form method="post" class="card admin-form">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="slug" value="{{ g.slug }}">
+  <h2>{{ g.name }} <small class="muted">{{ _('{n} كتابًا مرتبطًا', n=g.mapped|string|ar) }}</small></h2>
+  <div class="row2">
+    <div class="field"><label for="k-{{ g.slug }}">{{ _('كلمات مفتاحية (سطر لكل كلمة)') }}</label><textarea id="k-{{ g.slug }}" name="keywords" rows="6" dir="auto">{{ g.keywords_text }}</textarea></div>
+    <div class="field"><label for="h-{{ g.slug }}">{{ _('وسوم دالّة (سطر لكل وسم)') }}</label><textarea id="h-{{ g.slug }}" name="tag_hints" rows="6" dir="ltr">{{ g.hints_text }}</textarea></div>
+  </div>
+  <button class="btn gold small" type="submit">{{ _('حفظ وإعادة الحساب') }}</button>
+</form>{% endfor %}
+{% endblock %}

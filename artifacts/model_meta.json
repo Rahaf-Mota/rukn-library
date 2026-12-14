@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "built_at": "2026-12-11T13:04:51+00:00",
+  "signature": "9555474b1793",
+  "n_books": 128,
+  "n_training_ratings": 11941,
+  "collab_enabled": true,
+  "svd_components": 20,
+  "n_clusters": 21,
+  "data_source": "Horoof SAMPLE data (synthetic ratings, not real)",
+  "data_source_kind": "sample",
+  "db_id": "593fab69afaa4b888e22f752301504ac",
+  "semantic_embeddings_enabled": true,
+  "embedding_dim": 384,
+  "weights": {
+    "goal": 0.35,
+    "content": 0.25,
+    "collab": 0.2,
+    "preference": 0.1,
+    "popularity": 0.1
+  }
+}

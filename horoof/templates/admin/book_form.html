@@ -1,0 +1,27 @@
+{% extends 'base.html' %}{% from 'macros.html' import field %}
+{% block title %}{{ _('تعديل كتاب') if book else _('إضافة كتاب') }}{% endblock %}
+{% block content %}
+<h1>{{ _('تعديل: {title}', title=book['title']) if book else _('إضافة كتاب') }}</h1>{% include 'admin/_nav.html' %}
+<form method="post" class="card admin-form" novalidate>
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  {{ field('title', _('العنوان'), errors, form.get('title'), maxlength=300) }}
+  {{ field('authors', _('المؤلف/المؤلفون'), errors, form.get('authors'), required=False, maxlength=300) }}
+  <div class="field"><label for="f-description">{{ _('الوصف') }}</label><textarea id="f-description" name="description" rows="5" maxlength="5000" dir="auto">{{ form.get('description') or '' }}</textarea>
+    <small class="muted">{{ _('الوصف الجيد يحسّن التوصية المبنية على المحتوى.') }}</small></div>
+  <div class="row2">
+    {{ field('language_code', _('رمز اللغة (ara / eng)'), errors, form.get('language_code'), required=False, maxlength=8) }}
+    {{ field('year', _('سنة النشر'), errors, form.get('year'), type='number', required=False) }}
+  </div>
+  {{ field('tags', _('الوسوم (مفصولة بفواصل)'), errors, form.get('tags'), required=False) }}
+  <p class="label">{{ _('الأنواع') }}</p>
+  <div class="chips">{% for gn in genres %}<label class="chip pickable"><input type="checkbox" name="genres" value="{{ gn.slug }}" {% if gn.slug in selected %}checked{% endif %}><span>{{ gn.name }}</span></label>{% endfor %}</div>
+  <p class="label">{{ _('ربط يدوي بالأهداف (٠ إلى ١، اتركه فارغًا لاستخدام الحساب التلقائي)') }}</p>
+  <div class="row2">{% for g in goals %}
+    <div class="field {% if errors.get('goal_' ~ g.slug) %}has-error{% endif %}"><label for="goal_{{ g.slug }}">{{ g.name }}
+      {% if mappings.get(g.slug) %}<small class="muted">({{ _('يدوي') if mappings[g.slug].source == 'manual' else _('تلقائي') }}: {{ mappings[g.slug].score|num(2) }})</small>{% endif %}</label>
+      <input id="goal_{{ g.slug }}" name="goal_{{ g.slug }}" inputmode="decimal" dir="ltr"
+             value="{{ form.get('goal_' ~ g.slug) if form.get('goal_' ~ g.slug) is not none else '' }}">
+      {% if errors.get('goal_' ~ g.slug) %}<small class="error">{{ errors['goal_' ~ g.slug] }}</small>{% endif %}</div>{% endfor %}</div>
+  <button class="btn gold" type="submit">{{ _('حفظ') }}</button> <a class="btn ghost" href="{{ url_for('admin.books') }}">{{ _('رجوع') }}</a>
+</form>
+{% endblock %}

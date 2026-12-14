@@ -1,0 +1,28 @@
+{% extends 'base.html' %}{% from 'macros.html' import icon %}
+{% block title %}{{ _('اختر هدفك') }}{% endblock %}
+{% block content %}
+<section class="narrow">
+  <h1>{{ _('ما الذي تريده من قراءتك الآن؟') }}</h1>
+  <p class="muted">{{ _('اختيار الهدف طوعي ويعبّر عن نوع القراءة التي تفضلها فقط. اختر حتى ٣ أهداف.') }}</p>
+  <form method="get" action="{{ url_for('pages.recommendations') }}" id="goal-form" data-max-goals="3">
+    <input type="hidden" name="mine" value="0">
+    <fieldset class="goal-grid pick"><legend class="sr">{{ _('الأهداف') }}</legend>
+      {% for g in goals %}
+      <label class="goal-tile pickable"><input type="checkbox" name="goals" value="{{ g.slug }}" {% if g.slug in prefs.goals %}checked{% endif %}>
+        <span class="goal-ic">{{ icon(g.icon, 28) }}</span><b>{{ g.name }}</b><small>{{ g.description }}</small></label>
+      {% endfor %}
+    </fieldset>
+    <details class="more" {% if prefs.genres %}open{% endif %}><summary>{{ _('تفضيلات إضافية (اختياري)') }}</summary>
+      <p class="label">{{ _('الأنواع الأدبية المفضلة') }}</p>
+      <div class="chips">{% for gn in genres %}
+        <label class="chip pickable"><input type="checkbox" name="genres" value="{{ gn.slug }}" {% if gn.slug in prefs.genres %}checked{% endif %}><span>{{ gn.name }}</span></label>{% endfor %}</div>
+    </details>
+    <p class="hint" id="goal-hint" role="status"></p>
+    <div class="form-actions">
+      <button class="btn gold big" type="submit">{{ _('اعرض التوصيات') }}</button>
+      {% if current_user %}<button class="btn ghost big" type="submit" formmethod="post" formaction="{{ url_for('pages.save_preferences', next=next_url or None) }}" name="csrf_token" value="{{ csrf_token() }}">{{ _('احفظ تفضيلاتي وأعرض') }}</button>{% else %}
+      <span class="muted">{{ _('سجّل دخولك لحفظ تفضيلاتك.') }}</span>{% endif %}
+    </div>
+  </form>
+</section>
+{% endblock %}

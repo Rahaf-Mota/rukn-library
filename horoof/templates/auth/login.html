@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block title %}{{ _('تسجيل الدخول') }}{% endblock %}
+{% block content %}
+<section class="auth card">
+  <h1>{{ _('أهلًا بعودتك') }}</h1>
+  {% if error %}<div class="flash error" role="alert">{{ error }}</div>{% endif %}
+  <form method="post" novalidate>
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <input type="hidden" name="next" value="{{ request.args.get('next', '') }}">
+    <div class="field"><label for="f-identifier">{{ _('اسم المستخدم أو البريد') }}</label>
+      <input id="f-identifier" name="identifier" value="{{ ident }}" required autocomplete="username" dir="ltr" autofocus></div>
+    <div class="field"><label for="f-password">{{ _('كلمة المرور') }}</label>
+      <input id="f-password" name="password" type="password" required autocomplete="current-password" dir="ltr"></div>
+    <button class="btn gold big block" type="submit">{{ _('دخول') }}</button>
+  </form>
+  <p class="muted center"><a href="{{ url_for('auth.forgot') }}">{{ _('نسيت كلمة المرور؟') }}</a></p>
+  <p class="muted center">{{ _('ليس لديك حساب؟') }} <a href="{{ url_for('auth.register', next=request.args.get('next') or None) }}">{{ _('أنشئ حسابًا') }}</a></p>
+</section>
+{% endblock %}

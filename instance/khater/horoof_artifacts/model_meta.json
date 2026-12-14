@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "built_at": "2026-12-11T13:26:02+00:00",
+  "signature": "1c949d9da916",
+  "n_books": 3176,
+  "n_training_ratings": 0,
+  "collab_enabled": false,
+  "svd_components": null,
+  "n_clusters": 25,
+  "data_source": "khater",
+  "data_source_kind": "dataset",
+  "db_id": "f4c3c0af07a149339ff7654beda6ce4e",
+  "semantic_embeddings_enabled": true,
+  "embedding_dim": 384,
+  "weights": {
+    "goal": 0.35,
+    "content": 0.25,
+    "collab": 0.2,
+    "preference": 0.1,
+    "popularity": 0.1
+  }
+}

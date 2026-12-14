@@ -1,0 +1,41 @@
+{% extends 'base.html' %}{% from 'macros.html' import icon, book_card, cover %}
+{% block title %}{{ _('ابدأ رحلتك القرائية') }}{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">{{ _('توصية كتب تفهم هدفك') }}</p>
+    <h1>{{ _('اقرأ ما يناسب') }} <span class="gold">{{ _('هدفك اليوم') }}</span></h1>
+    <p class="lead">{{ _('اختر ما تريد من القراءة — تحفيز، استرخاء، مهارة، علم، مغامرة، رومانسية أو تاريخ — ويقترح لك «<span class=rokn>رُكن</span>» كتبًا مع <b>سبب واضح</b> لكل اقتراح.')|safe }}</p>
+    <p class="cta"><a class="btn gold big" href="{{ url_for('pages.goals') }}">{{ _('اختر هدفك') }}</a>
+      {% if not current_user %}<a class="btn ghost light big" href="{{ url_for('auth.register') }}">{{ _('أنشئ حسابك') }}</a>{% endif %}</p>
+    <ul class="stats">
+      <li><b>{{ counts.books|ar }}</b><span>{{ _('كتاب (مفرد)') if lang == 'en' and counts.books == 1 else _('كتاب') }}</span></li>
+      <li><b>{{ counts.users|ar }}</b><span>{{ _('قارئ (مفرد)') if lang == 'en' and counts.users == 1 else _('قارئ') }}</span></li>
+      <li><b>{{ goals|length|ar }}</b><span>{{ _('هدف قرائي (مفرد)') if lang == 'en' and goals|length == 1 else _('أهداف قرائية') }}</span></li>
+    </ul>
+  </div>
+  <div class="hero-shelf" aria-hidden="true">
+    {% for b in popular[:5] %}<div class="shelf-book">{{ cover(b, 'lg') }}</div>{% endfor %}
+  </div>
+</section>
+
+{% if error %}<div class="flash error">{{ error }}</div>{% endif %}
+
+<section>
+  <h2>{{ _('ماذا تريد من قراءتك؟') }}</h2>
+  <div class="goal-grid">
+    {% for g in goals %}
+    <a class="goal-tile" href="{{ url_for('pages.recommendations', goals=g.slug, mine=0) }}">
+      <span class="goal-ic">{{ icon(g.icon, 28) }}</span><b>{{ g.name }}</b><small>{{ g.description }}</small></a>
+    {% endfor %}
+  </div>
+</section>
+
+{% if personal %}
+<section><div class="section-head"><h2>{{ _('مختارة لك') }}</h2><a href="{{ url_for('pages.recommendations') }}">{{ _('عرض الكل') }}</a></div>
+  <div class="grid">{% for b in personal %}{{ book_card(b, hide='remove') }}{% endfor %}</div></section>
+{% endif %}
+
+<section><div class="section-head"><h2>{{ _('الأكثر قراءة') }}</h2><a href="{{ url_for('khater.index') }}">{{ _('استعرض الكل') }}</a></div>
+  <div class="grid">{% for b in popular %}{{ book_card(b, reasons=False) }}{% endfor %}</div></section>
+{% endblock %}
