@@ -1361,3 +1361,12 @@
 2026-12-14 19:22:12,673 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:12] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
 2026-12-14 19:22:12,679 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:12] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
 2026-12-14 19:22:12,683 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:22:12] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:47:28,943 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:47:28] "GET /admin/feedback HTTP/1.1" 200 -
+2026-12-14 19:47:29,052 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:47:29] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:47:29,055 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:47:29] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
+2026-12-14 19:47:29,077 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:47:29] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:47:29,165 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:47:29] "[36mGET /static/img/favicon.svg?v=2 HTTP/1.1[0m" 304 -
+2026-12-14 19:47:33,733 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:47:33] "GET / HTTP/1.1" 200 -
+2026-12-14 19:47:33,762 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:47:33] "[36mGET /static/css/app.css HTTP/1.1[0m" 304 -
+2026-12-14 19:47:33,765 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:47:33] "[36mGET /static/css/theme-brown.css HTTP/1.1[0m" 304 -
+2026-12-14 19:47:33,771 INFO werkzeug: 127.0.0.1 - - [14/Dec/2026 19:47:33] "[36mGET /static/js/app.js HTTP/1.1[0m" 304 -
